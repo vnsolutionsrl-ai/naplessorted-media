@@ -1,101 +1,821 @@
 [
  {
-  "q": "Porta Capuana",
-  "title": "File:Porta Capuana - Naples 2013-05-16 10-18-55 DxO.jpg",
-  "file": "commons/search/4af2560d93.jpg",
-  "w": 2476,
-  "h": 3819,
-  "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Berthold_Werner\" title=\"User:Berthold Werner\">Berthold Werner</a>",
-  "license": "CC BY-SA 3.0"
- },
- {
-  "q": "Porta Capuana",
-  "title": "File:Porta Capuana - Naples 2013-05-16 10-19-01 DxO.jpg",
-  "file": "commons/search/7e87c0bc48.jpg",
-  "w": 3410,
-  "h": 2496,
-  "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Berthold_Werner\" title=\"User:Berthold Werner\">Berthold Werner</a>",
-  "license": "CC BY-SA 3.0"
- },
- {
-  "q": "Porta Capuana",
-  "title": "File:Porta Capuana - Naples 2013-05-16 10-19-43 DxO.jpg",
-  "file": "commons/search/405dc3e2a5.jpg",
-  "w": 2149,
-  "h": 3439,
-  "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Berthold_Werner\" title=\"User:Berthold Werner\">Berthold Werner</a>",
-  "license": "CC BY-SA 3.0"
- },
- {
-  "q": "Porta Capuana",
-  "title": "File:Porta Capuana 2022.jpg",
-  "file": "commons/search/cbdce4f94f.jpg",
-  "w": 2560,
-  "h": 1152,
-  "artist": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:MV001&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:MV001 (page does not exist)\">Marco Vito MV001</a>",
+  "q": "Pompeii amphitheatre interior",
+  "title": "File:Amphitheatre (Pompéi).jpg",
+  "file": "commons/search/2014492d2d.jpg",
+  "w": 2953,
+  "h": 2244,
+  "artist": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Macmougins&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Macmougins (page does not exist)\">Macmougins</a>",
   "license": "CC BY-SA 4.0"
  },
  {
-  "q": "Porta Capuana",
-  "title": "File:Puerta Capuana, Nápoles, Italia, 2023-03-25, DD 107.jpg",
-  "file": "commons/search/530c5a1f9f.jpg",
-  "w": 7914,
-  "h": 5276,
-  "artist": "<bdi><a href=\"https://www.wikidata.org/wiki/Q28147777\" class=\"extiw\" title=\"d:Q28147777\"><span title=\"Spanish photographer\">Diego Delso</span></a></bdi>",
+  "q": "Pompeii amphitheatre interior",
+  "title": "File:Interior view of Pompeii Amphitheatre, 2016.jpg",
+  "file": "commons/search/3299809986.jpg",
+  "w": 4513,
+  "h": 3009,
+  "artist": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/9996363@N08\">Sarahhoa</a>",
+  "license": "CC BY-SA 2.0"
+ },
+ {
+  "q": "Pompeii amphitheatre interior",
+  "title": "File:Interior view of Pompeii Amphitheatre (monochrome), 2016.jpg",
+  "file": "commons/search/3c515f8504.jpg",
+  "w": 4513,
+  "h": 3009,
+  "artist": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/9996363@N08\">Sarahhoa</a>",
+  "license": "CC BY-SA 2.0"
+ },
+ {
+  "q": "Pompeii amphitheatre interior",
+  "title": "File:Italie Pompei Amphitheatre - panoramio.jpg",
+  "file": "commons/search/39baf44528.jpg",
+  "w": 3288,
+  "h": 2136,
+  "artist": "<a rel=\"nofollow\" class=\"external text\" href=\"https://web.archive.org/web/20161028234756/http://www.panoramio.com/user/7081175?with_photo_id=105363038\">rene boulay</a>",
+  "license": "CC BY-SA 3.0"
+ },
+ {
+  "q": "Pompeii amphitheatre interior",
+  "title": "File:Pompeii, Italy, Pompeii stadium.jpg",
+  "file": "commons/search/f04d02516a.jpg",
+  "w": 3072,
+  "h": 2048,
+  "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Argenberg\" title=\"User:Argenberg\">Vyacheslav Argenberg</a>",
+  "license": "CC BY 4.0"
+ },
+ {
+  "q": "Pompeii amphitheatre interior",
+  "title": "File:Pompeii - Ampitheatre from Above.jpg",
+  "file": "commons/search/0e0a63669b.jpg",
+  "w": 2048,
+  "h": 1536,
+  "artist": "<a href=\"https://en.wikipedia.org/wiki/User:Lord_Pheasant\" class=\"extiw\" title=\"wikipedia:User:Lord Pheasant\">Lord Pheasant</a> at <a href=\"https://en.wikipedia.org/wiki/\" class=\"extiw\" title=\"wikipedia:\">English Wikipedia</a>",
+  "license": "Public domain"
+ },
+ {
+  "q": "Pompeii amphitheatre interior",
+  "title": "File:Pompeii Ruins Amphitheater (48443198356).jpg",
+  "file": "commons/search/48d7ac1517.jpg",
+  "w": 6000,
+  "h": 4000,
+  "artist": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/101561334@N08\">Gary Todd</a> from Xinzheng, China",
+  "license": "Public domain"
+ },
+ {
+  "q": "Anfiteatro Pompei",
+  "title": "File:Amphitheatre of Pompeii, Exterior, Noon.jpg",
+  "file": "commons/search/fb1ed4aa57.jpg",
+  "w": 5436,
+  "h": 3619,
+  "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Lion-hearted85\" title=\"User:Lion-hearted85\">Marco Ober</a>",
   "license": "CC BY-SA 4.0"
  },
  {
-  "q": "Porta Capuana",
-  "title": "File:Tram L1 Poggioreale & Porta Capuana-St'Elmo.JPG",
-  "file": "commons/search/eba8bd2ceb.jpg",
+  "q": "Anfiteatro Pompei",
+  "title": "File:Amphitheatre of Pompeii, Exterior, Sunset.jpg",
+  "file": "commons/search/25564dfec8.jpg",
+  "w": 5456,
+  "h": 3632,
+  "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Lion-hearted85\" title=\"User:Lion-hearted85\">Marco Ober</a>",
+  "license": "CC BY-SA 4.0"
+ },
+ {
+  "q": "Anfiteatro Pompei",
+  "title": "File:Anfiteatro (Pompei) 3.JPG",
+  "file": "commons/search/678fedd739.jpg",
+  "w": 2048,
+  "h": 1536,
+  "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Mentnafunangann\" class=\"mw-redirect\" title=\"User:Mentnafunangann\">Mentnafunangann</a>",
+  "license": "CC BY-SA 3.0"
+ },
+ {
+  "q": "Anfiteatro Pompei",
+  "title": "File:Anfiteatro (Pompei) 7.JPG",
+  "file": "commons/search/584101f995.jpg",
+  "w": 2048,
+  "h": 1536,
+  "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Mentnafunangann\" class=\"mw-redirect\" title=\"User:Mentnafunangann\">Mentnafunangann</a>",
+  "license": "CC BY-SA 3.0"
+ },
+ {
+  "q": "Anfiteatro Pompei",
+  "title": "File:Anfiteatro (Pompei) 8.JPG",
+  "file": "commons/search/e7e70d1b69.jpg",
+  "w": 2048,
+  "h": 1536,
+  "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Mentnafunangann\" class=\"mw-redirect\" title=\"User:Mentnafunangann\">Mentnafunangann</a>",
+  "license": "CC BY-SA 3.0"
+ },
+ {
+  "q": "Anfiteatro Pompei",
+  "title": "File:I08 187 Via di Castricio, Amphitheater.jpg",
+  "file": "commons/search/7f295c01b3.jpg",
+  "w": 4434,
+  "h": 2956,
+  "artist": "<a href=\"https://de.wikipedia.org/wiki/User:Falk2\" class=\"extiw\" title=\"de:User:Falk2\">Falk2</a>",
+  "license": "CC BY-SA 4.0"
+ },
+ {
+  "q": "Anfiteatro Pompei",
+  "title": "File:Piazzale Anfiteatro (Pompeii) with Palaestra Grande in Pompeii, 2016.jpg",
+  "file": "commons/search/f7aede0eb0.jpg",
+  "w": 4608,
+  "h": 3456,
+  "artist": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/9996363@N08\">Sarahhoa</a>",
+  "license": "CC BY-SA 2.0"
+ },
+ {
+  "q": "Anfiteatro Pompei",
+  "title": "File:Pompei - Esterno dell’anfiteatro romano.jpeg",
+  "file": "commons/search/c67ba92f48.jpg",
+  "w": 3000,
+  "h": 2000,
+  "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Tinus70\" title=\"User:Tinus70\">Tinus70</a>",
+  "license": "CC BY-SA 4.0"
+ },
+ {
+  "q": "Anfiteatro Pompei",
+  "title": "File:Pompei - anfiteatro romano di Pompei - 2026-09-19 09-21-41 001.jpg",
+  "file": "commons/search/564d4196dd.jpg",
+  "w": 4624,
+  "h": 2744,
+  "artist": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Francoamantea&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Francoamantea (page does not exist)\">Francoamantea</a>",
+  "license": "CC BY-SA 4.0"
+ },
+ {
+  "q": "Anfiteatro Pompei",
+  "title": "File:Pompeii Palaestra 20240504 144926.jpg",
+  "file": "commons/search/99e9a6671c.jpg",
+  "w": 4000,
+  "h": 2252,
+  "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Rigorius\" title=\"User:Rigorius\">Rigorius</a>",
+  "license": "CC BY-SA 4.0"
+ },
+ {
+  "q": "Pompeii stepping stones",
+  "title": "File:Pompeii, Italy 105.jpg",
+  "file": "commons/search/cfbbbbbff7.jpg",
+  "w": 4128,
+  "h": 3096,
+  "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Simon_Burchell\" title=\"User:Simon Burchell\">Simon Burchell</a>",
+  "license": "CC BY-SA 4.0"
+ },
+ {
+  "q": "Pompeii stepping stones",
+  "title": "File:Pompeii, Italy 90.jpg",
+  "file": "commons/search/2a67583351.jpg",
+  "w": 4128,
+  "h": 3096,
+  "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Simon_Burchell\" title=\"User:Simon Burchell\">Simon Burchell</a>",
+  "license": "CC BY-SA 4.0"
+ },
+ {
+  "q": "Pompeii stepping stones",
+  "title": "File:Pompeii, Stepping stones at Via del Tempio d'Iside (48442377296).jpg",
+  "file": "commons/search/efbccdd4e2.jpg",
+  "w": 6000,
+  "h": 4000,
+  "artist": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/101561334@N08\">Gary Todd</a> from Xinzheng, China",
+  "license": "Public domain"
+ },
+ {
+  "q": "Pompeii stepping stones",
+  "title": "File:Pompeii, Stepping stones on Vicolo di Tesmo (48441245547).jpg",
+  "file": "commons/search/cafa1c66ce.jpg",
+  "w": 6000,
+  "h": 4000,
+  "artist": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/101561334@N08\">Gary Todd</a> from Xinzheng, China",
+  "license": "Public domain"
+ },
+ {
+  "q": "Pompeii stepping stones",
+  "title": "File:Pompeii 2021 - 03.jpg",
+  "file": "commons/search/00cc95771f.jpg",
+  "w": 3390,
+  "h": 2260,
+  "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Pudelek\" title=\"User:Pudelek\">Pudelek</a>",
+  "license": "CC BY-SA 4.0"
+ },
+ {
+  "q": "Pompeii stepping stones",
+  "title": "File:Pompeii 20230623 033.jpg",
+  "file": "commons/search/2bc2b15338.jpg",
   "w": 4000,
   "h": 3000,
-  "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Cristianrodenas\" title=\"User:Cristianrodenas\">Cristianrodenas</a>",
+  "artist": "Argo Navis",
+  "license": "CC BY-SA 4.0"
+ },
+ {
+  "q": "Pompeii stepping stones",
+  "title": "File:Pompeii 920.jpg",
+  "file": "commons/search/c6e2eea44a.jpg",
+  "w": 5472,
+  "h": 3648,
+  "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Sparrow_(%E9%BA%BB%E9%9B%80)\" class=\"mw-redirect\" title=\"User:Sparrow (麻雀)\">Sparrow (麻雀)</a>",
+  "license": "CC BY-SA 4.0"
+ },
+ {
+  "q": "Pompeii stepping stones",
+  "title": "File:Pompeii Via dell' Abbondanza 01.jpg",
+  "file": "commons/search/05284ed89d.jpg",
+  "w": 3592,
+  "h": 4832,
+  "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Ad_Meskens\" title=\"User:Ad Meskens\">Ad Meskens</a><div style=\"clear:both; border: 1px solid #999; margin: 1em; padding: 1em; background-color: #eeefff;\">\n<p>You are free to use this picture for any purpose as long as you credit its author, <b><a href=\"//commons.wikimedia.org/wiki/User:AdMeskens\" class=\"mw-redirect\" title=\"User:AdMeskens\">Ad Meskens</a></b>.\n</p><p>Example: <span style=\"background-color:#FFF\"> © Ad Meskens / Wikimedia Commons</span>\n</p><p><span typeof=\"mw:File\"><a href=\"//commons.wikimedia.org/wiki/File:Start_hand.svg\" class=\"mw-file-description\"><img src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Start_hand.svg/40px-Start_hand.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"35\" height=\"35\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Start_hand.svg/120px-Start_hand.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"64\" data-file-height=\"64\"></a></span>  If you use this work <i>outside</i> of the Wikimedia projects, <b><a href=\"//commons.wikimedia.org/wiki/User_talk:AdMeskens\" class=\"mw-redirect\" title=\"User talk:AdMeskens\">a message</a></b> or a copy is very much appreciated.\n</p><p><span typeof=\"mw:File\"><a href=\"//commons.wikimedia.org/wiki/File:CC_some_rights_reserved.svg\" class=\"mw-file-description\"><img src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/CC_some_rights_reserved.svg/250px-CC_some_rights_reserved.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"125\" height=\"50\" class=\"mw-file-element\" data-file-width=\"744\" data-file-height=\"300\"></a></span>\n\tThis image is not in the public domain. A statement such as \"From Wikimedia Commons\" or similar is not by itself sufficient. If you do not provide clear attribution to the author you do not comply with the terms of the file's license and you may not use this file. If you are unable or unwilling to provide attribution you should contact Ad Meskens to negotiate a different license.\n</p>\n</div>",
+  "license": "CC BY-SA 4.0"
+ },
+ {
+  "q": "Pompeii stepping stones",
+  "title": "File:Stepping Stones (15724307789).jpg",
+  "file": "commons/search/12200f1d44.jpg",
+  "w": 3000,
+  "h": 4000,
+  "artist": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/49169223@N00\">daryl_mitchell</a> from Saskatoon, Saskatchewan, Canada",
+  "license": "CC BY-SA 2.0"
+ },
+ {
+  "q": "Pompeii stepping stones",
+  "title": "File:Stepping stone at Vicolo delle Terme (Pompeii), 2016.jpg",
+  "file": "commons/search/3e5da74ae1.jpg",
+  "w": 3157,
+  "h": 4209,
+  "artist": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/9996363@N08\">Sarahhoa</a>",
+  "license": "CC BY-SA 2.0"
+ },
+ {
+  "q": "Pompeii cart ruts street",
+  "title": "File:Frances (Appleton) Longfellow to Emmeline (Austin) Wadsworth, 7 July 1839 (abbaf137-a7b9-4208-b079-c6ee191f1800).jpg",
+  "file": "commons/search/56bc093243.jpg",
+  "w": 2543,
+  "h": 3503,
+  "artist": "Fanny (Appleton) Longfellow (1817-1861)",
+  "license": "Public domain"
+ },
+ {
+  "q": "Pompeii cart ruts street",
+  "title": "File:Frances (Appleton) Longfellow to Emmeline (Austin) Wadsworth, 7 July 1839 (b6aeecf2-7c3d-43ec-8527-92b2129d3289).jpg",
+  "file": "commons/search/2f242f141e.jpg",
+  "w": 2543,
+  "h": 3503,
+  "artist": "Fanny (Appleton) Longfellow (1817-1861)",
+  "license": "Public domain"
+ },
+ {
+  "q": "Pompeii cart ruts street",
+  "title": "File:Frances (Appleton) Longfellow to Emmeline (Austin) Wadsworth, 7 July 1839 (c2fb623c-0f0f-48c5-a6b6-c0b089a9db94).jpg",
+  "file": "commons/search/ed4be70276.jpg",
+  "w": 2543,
+  "h": 3503,
+  "artist": "Fanny (Appleton) Longfellow (1817-1861)",
+  "license": "Public domain"
+ },
+ {
+  "q": "Pompeii cart ruts street",
+  "title": "File:Frances (Appleton) Longfellow to Emmeline (Austin) Wadsworth, 7 July 1839 (c81b1e4a-7b57-40fc-8f34-e467680f28f2).jpg",
+  "file": "commons/search/8465c6a5f6.jpg",
+  "w": 2543,
+  "h": 3503,
+  "artist": "Fanny (Appleton) Longfellow (1817-1861)",
+  "license": "Public domain"
+ },
+ {
+  "q": "Pompeii cart ruts street",
+  "title": "File:Pompeii, Stepping stones at Via del Tempio d'Iside (48442377296).jpg",
+  "file": "commons/search/efbccdd4e2.jpg",
+  "w": 6000,
+  "h": 4000,
+  "artist": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/101561334@N08\">Gary Todd</a> from Xinzheng, China",
+  "license": "Public domain"
+ },
+ {
+  "q": "Pompeii cart ruts street",
+  "title": "File:Streets of Pompeii (7238419424).jpg",
+  "file": "commons/search/897723575d.jpg",
+  "w": 4000,
+  "h": 3000,
+  "artist": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/29797746@N08\">Dave &amp; Margie Hill / Kleerup</a> from Centennial, CO, USA",
+  "license": "CC BY-SA 2.0"
+ },
+ {
+  "q": "Pompeii cart ruts street",
+  "title": "File:The Streets of Pompeii (14842888779).jpg",
+  "file": "commons/search/e6f6c39f23.jpg",
+  "w": 4827,
+  "h": 3197,
+  "artist": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/41523983@N08\">Carole Raddato</a> from FRANKFURT, Germany",
+  "license": "CC BY-SA 2.0"
+ },
+ {
+  "q": "Pompeii cart ruts street",
+  "title": "File:Wheel ruts Pompeii.JPG",
+  "file": "commons/search/1f7cfd21bf.jpg",
+  "w": 2592,
+  "h": 1944,
+  "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Dvortygirl\" title=\"User:Dvortygirl\">Dvortygirl</a>",
+  "license": "CC BY-SA 4.0"
+ },
+ {
+  "q": "Lupanare Pompei",
+  "title": "File:Lupanare (Pompei) WLM 001.JPG",
+  "file": "commons/search/937207869b.jpg",
+  "w": 2962,
+  "h": 1979,
+  "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Mentnafunangann\" class=\"mw-redirect\" title=\"User:Mentnafunangann\">Mentnafunangann</a>",
+  "license": "CC BY-SA 4.0"
+ },
+ {
+  "q": "Lupanare Pompei",
+  "title": "File:Lupanare (Pompei) WLM 004.JPG",
+  "file": "commons/search/b1f9ae1004.jpg",
+  "w": 2992,
+  "h": 2000,
+  "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Mentnafunangann\" class=\"mw-redirect\" title=\"User:Mentnafunangann\">Mentnafunangann</a>",
+  "license": "CC BY-SA 4.0"
+ },
+ {
+  "q": "Lupanare Pompei",
+  "title": "File:Lupanare (Pompei) WLM 005.JPG",
+  "file": "commons/search/1146573f32.jpg",
+  "w": 2992,
+  "h": 2000,
+  "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Mentnafunangann\" class=\"mw-redirect\" title=\"User:Mentnafunangann\">Mentnafunangann</a>",
+  "license": "CC BY-SA 4.0"
+ },
+ {
+  "q": "Lupanare Pompei",
+  "title": "File:Lupanare (Pompei) WLM 006.JPG",
+  "file": "commons/search/fcd2bfe297.jpg",
+  "w": 2844,
+  "h": 1901,
+  "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Mentnafunangann\" class=\"mw-redirect\" title=\"User:Mentnafunangann\">Mentnafunangann</a>",
+  "license": "CC BY-SA 4.0"
+ },
+ {
+  "q": "Lupanare Pompei",
+  "title": "File:Lupanare a Pompei -.jpg",
+  "file": "commons/search/63f6e74ba1.jpg",
+  "w": 3264,
+  "h": 2448,
+  "artist": "<a href=\"//commons.wikimedia.org/wiki/User:DinaBenedettoFerrandina\" title=\"User:DinaBenedettoFerrandina\">DinaBenedettoFerrandina</a>",
+  "license": "CC BY-SA 4.0"
+ },
+ {
+  "q": "Lupanare Pompei",
+  "title": "File:Pompei, street - panoramio.jpg",
+  "file": "commons/search/bbb9f15c84.jpg",
+  "w": 2848,
+  "h": 4272,
+  "artist": "<a rel=\"nofollow\" class=\"external text\" href=\"https://web.archive.org/web/20161021131627/http://www.panoramio.com/user/2994848?with_photo_id=60649226\">Daria</a>",
+  "license": "CC BY 3.0"
+ },
+ {
+  "q": "Lupanare Pompei",
+  "title": "File:Pompei 2015 (18814288776).jpg",
+  "file": "commons/search/e16fefeeff.jpg",
+  "w": 4000,
+  "h": 3000,
+  "artist": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/41099823@N00\">ho visto nina volare</a> from Italy",
+  "license": "CC BY-SA 2.0"
+ },
+ {
+  "q": "Lupanare Pompei",
+  "title": "File:Pompei 5234.jpg",
+  "file": "commons/search/678eebcee9.jpg",
+  "w": 1800,
+  "h": 1200,
+  "artist": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/33200530@N04\">General Cucombre</a> from New York, USA",
+  "license": "CC BY 2.0"
+ },
+ {
+  "q": "Lupanare Pompei",
+  "title": "File:Pompei 龐貝 - panoramio (7).jpg",
+  "file": "commons/search/13af4f88e1.jpg",
+  "w": 3264,
+  "h": 2448,
+  "artist": "<a rel=\"nofollow\" class=\"external text\" href=\"https://web.archive.org/web/20161031201359/http://www.panoramio.com/user/6452510?with_photo_id=126267811\">lienyuan lee</a>",
+  "license": "CC BY 3.0"
+ },
+ {
+  "q": "Lupanare Pompei",
+  "title": "File:Vicolo del Balcone Pensile (15732223578).jpg",
+  "file": "commons/search/f06cf88b58.jpg",
+  "w": 3000,
+  "h": 4000,
+  "artist": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/49169223@N00\">daryl_mitchell</a> from Saskatoon, Saskatchewan, Canada",
+  "license": "CC BY-SA 2.0"
+ },
+ {
+  "q": "Lupanare Pompei",
+  "title": "File:Vicolo del Lupanare (Pompeii) - panoramio - roadmap (16).jpg",
+  "file": "commons/search/c6dd3e788c.jpg",
+  "w": 2112,
+  "h": 2816,
+  "artist": "<a rel=\"nofollow\" class=\"external text\" href=\"https://web.archive.org/web/20161013205959/http://www.panoramio.com/user/3491726?with_photo_id=25443612\">roadmap</a>",
+  "license": "CC BY 3.0"
+ },
+ {
+  "q": "Lupanare Pompei",
+  "title": "File:Переулок Лупанария (бордель, публичный дом) (vicolo del lupanare). Справа Стабианские термы. - panoramio.jpg",
+  "file": "commons/search/fbae6e0427.jpg",
+  "w": 5184,
+  "h": 3456,
+  "artist": "<a rel=\"nofollow\" class=\"external text\" href=\"https://web.archive.org/web/20161029011250/http://www.panoramio.com/user/1209577?with_photo_id=97616888\">tiger rus</a>",
+  "license": "CC BY 3.0"
+ },
+ {
+  "q": "Terme del Foro Pompei",
+  "title": "File:Pompei, Terme del Foro - panoramio.jpg",
+  "file": "commons/search/fe107353c1.jpg",
+  "w": 4752,
+  "h": 3168,
+  "artist": "<a rel=\"nofollow\" class=\"external text\" href=\"https://web.archive.org/web/20161013233057/http://www.panoramio.com/user/410152?with_photo_id=24349469\">Carlo Pelagalli</a>",
   "license": "CC BY-SA 3.0"
  },
  {
-  "q": "Porta Capuana",
-  "title": "File:X2.18 Porta Capuana.jpg",
-  "file": "commons/search/430ab295cd.jpg",
-  "w": 5665,
-  "h": 3681,
+  "q": "Terme del Foro Pompei",
+  "title": "File:Pompei, terme del Foro - panoramio.jpg",
+  "file": "commons/search/3907cf2a9e.jpg",
+  "w": 4752,
+  "h": 3168,
+  "artist": "<a rel=\"nofollow\" class=\"external text\" href=\"https://web.archive.org/web/20161029194026/http://www.panoramio.com/user/410152?with_photo_id=24349431\">Carlo Pelagalli</a>",
+  "license": "CC BY-SA 3.0"
+ },
+ {
+  "q": "Terme del Foro Pompei",
+  "title": "File:Terme del Foro (Pompei) WLM 001.JPG",
+  "file": "commons/search/f6b3411b52.jpg",
+  "w": 2992,
+  "h": 2000,
+  "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Mentnafunangann\" class=\"mw-redirect\" title=\"User:Mentnafunangann\">Mentnafunangann</a>",
+  "license": "CC BY-SA 3.0"
+ },
+ {
+  "q": "Terme del Foro Pompei",
+  "title": "File:Terme del Foro (Pompei) WLM 003.JPG",
+  "file": "commons/search/c0825fdfbf.jpg",
+  "w": 2992,
+  "h": 2000,
+  "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Mentnafunangann\" class=\"mw-redirect\" title=\"User:Mentnafunangann\">Mentnafunangann</a>",
+  "license": "CC BY-SA 3.0"
+ },
+ {
+  "q": "Terme del Foro Pompei",
+  "title": "File:Terme del Foro (Pompei) WLM 006.JPG",
+  "file": "commons/search/71cfb8c199.jpg",
+  "w": 2992,
+  "h": 2000,
+  "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Mentnafunangann\" class=\"mw-redirect\" title=\"User:Mentnafunangann\">Mentnafunangann</a>",
+  "license": "CC BY-SA 3.0"
+ },
+ {
+  "q": "Terme del Foro Pompei",
+  "title": "File:Terme del Foro (Pompei) WLM 009.JPG",
+  "file": "commons/search/f221a3e45e.jpg",
+  "w": 2000,
+  "h": 2992,
+  "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Mentnafunangann\" class=\"mw-redirect\" title=\"User:Mentnafunangann\">Mentnafunangann</a>",
+  "license": "CC BY-SA 3.0"
+ },
+ {
+  "q": "Terme del Foro Pompei",
+  "title": "File:Terme del Foro (Pompei) WLM 011.JPG",
+  "file": "commons/search/4b743e3189.jpg",
+  "w": 2000,
+  "h": 2992,
+  "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Mentnafunangann\" class=\"mw-redirect\" title=\"User:Mentnafunangann\">Mentnafunangann</a>",
+  "license": "CC BY-SA 3.0"
+ },
+ {
+  "q": "Terme del Foro Pompei",
+  "title": "File:Terme del Foro (Pompei) WLM 012.JPG",
+  "file": "commons/search/6307b1c805.jpg",
+  "w": 2992,
+  "h": 2000,
+  "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Mentnafunangann\" class=\"mw-redirect\" title=\"User:Mentnafunangann\">Mentnafunangann</a>",
+  "license": "CC BY-SA 3.0"
+ },
+ {
+  "q": "Terme del Foro Pompei",
+  "title": "File:Terme del Foro (Pompei) WLM 013.JPG",
+  "file": "commons/search/56c6df502c.jpg",
+  "w": 2992,
+  "h": 2000,
+  "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Mentnafunangann\" class=\"mw-redirect\" title=\"User:Mentnafunangann\">Mentnafunangann</a>",
+  "license": "CC BY-SA 3.0"
+ },
+ {
+  "q": "Terme del Foro Pompei",
+  "title": "File:Terme del Foro (Pompei) WLM 015.JPG",
+  "file": "commons/search/4746a4fe48.jpg",
+  "w": 2992,
+  "h": 2000,
+  "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Mentnafunangann\" class=\"mw-redirect\" title=\"User:Mentnafunangann\">Mentnafunangann</a>",
+  "license": "CC BY-SA 3.0"
+ },
+ {
+  "q": "Terme del Foro Pompei",
+  "title": "File:Terme del Foro (Pompei) WLM 016.JPG",
+  "file": "commons/search/dacb5b1d62.jpg",
+  "w": 2992,
+  "h": 2000,
+  "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Mentnafunangann\" class=\"mw-redirect\" title=\"User:Mentnafunangann\">Mentnafunangann</a>",
+  "license": "CC BY-SA 3.0"
+ },
+ {
+  "q": "Terme del Foro Pompei",
+  "title": "File:Terme del Foro (Pompei) WLM 019.JPG",
+  "file": "commons/search/8e8887f0e6.jpg",
+  "w": 2992,
+  "h": 2000,
+  "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Mentnafunangann\" class=\"mw-redirect\" title=\"User:Mentnafunangann\">Mentnafunangann</a>",
+  "license": "CC BY-SA 3.0"
+ },
+ {
+  "q": "Pompeii Sommer photograph",
+  "title": "File:-Plaster Casts of Bodies, Pompeii- MET DP262064.jpg",
+  "file": "commons/search/2f8c099d55.jpg",
+  "w": 3881,
+  "h": 2833,
+  "artist": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Giorgio_Sommer\" class=\"extiw\" title=\"w:en:Giorgio Sommer\"><span title=\"German-Italian photographer (1834-1914)\">Giorgio Sommer</span></a></bdi>",
+  "license": "CC0"
+ },
+ {
+  "q": "Pompeii Sommer photograph",
+  "title": "File:1863 Sommer Menschliche Abgüsse aus Pompeij anagoria.JPG",
+  "file": "commons/search/fd90bf57cd.jpg",
+  "w": 4752,
+  "h": 3168,
+  "artist": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Giorgio_Sommer\" class=\"extiw\" title=\"w:en:Giorgio Sommer\"><span title=\"German-Italian photographer (1834-1914)\">Giorgio Sommer</span></a></bdi>",
+  "license": "Public domain"
+ },
+ {
+  "q": "Pompeii Sommer photograph",
+  "title": "File:1865 Sommer Pompeij anagoria.JPG",
+  "file": "commons/search/16cba1e689.jpg",
+  "w": 3592,
+  "h": 2896,
+  "artist": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Giorgio_Sommer\" class=\"extiw\" title=\"w:en:Giorgio Sommer\"><span title=\"German-Italian photographer (1834-1914)\">Giorgio Sommer</span></a></bdi>",
+  "license": "Public domain"
+ },
+ {
+  "q": "Pompeii Sommer photograph",
+  "title": "File:Giorgio Sommer, Impronte umane (Pompeii), 1873, NGA 136571.jpg",
+  "file": "commons/search/ea6995cb2e.jpg",
+  "w": 3000,
+  "h": 2385,
+  "artist": "<div class=\"fn value\">\nGiorgio Sommer</div>",
+  "license": "CC0"
+ },
+ {
+  "q": "Pompeii Sommer photograph",
+  "title": "File:Giorgio Sommer, Impronte umane (Pompeii), 1873, NGA 136572.jpg",
+  "file": "commons/search/df70500eea.jpg",
+  "w": 3000,
+  "h": 2207,
+  "artist": "<div class=\"fn value\">\nGiorgio Sommer</div>",
+  "license": "CC0"
+ },
+ {
+  "q": "Pompeii Sommer photograph",
+  "title": "File:Giorgio Sommer, View of Pompeii, Casa di Marco Lucrezio, c. 1870, NGA 136570.jpg",
+  "file": "commons/search/bdbdeb661a.jpg",
+  "w": 3000,
+  "h": 2322,
+  "artist": "<div class=\"fn value\">\nGiorgio Sommer</div>",
+  "license": "CC0"
+ },
+ {
+  "q": "Pompeii Sommer photograph",
+  "title": "File:Giorgio Sommer (Italian, born Germany - (Cast of a Dog Killed by the Eruption of Mount Vesuvius, Pompeii) - Google Art Project.jpg",
+  "file": "commons/search/9d6815fb8c.jpg",
+  "w": 4192,
+  "h": 3346,
+  "artist": "<div class=\"fn value\">\nGiorgio Sommer (Italian, born Germany, 1834 - 1914) (1834 - 1914) – photographer (Italian)<br> <a rel=\"nofollow\" class=\"external text\" href=\"http://www.googleartproject.com/artist/giorgio-sommer/6785855/\">Details on Google Art Project</a></div>",
+  "license": "Public domain"
+ },
+ {
+  "q": "Pompeii Sommer photograph",
+  "title": "File:Panorama of Pompeii with Via di Mercurio.jpg",
+  "file": "commons/search/d891117c25.jpg",
+  "w": 2953,
+  "h": 2244,
+  "artist": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Macmougins&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Macmougins (page does not exist)\">Macmougins</a> <span class=\"mw-valign-text-top noprint\" typeof=\"mw:File/Frameless\"><a href=\"//commons.wikimedia.org/wiki/File:Panorama_of_Pompeii_with_Via_di_Mercurio.jpg#P170\" title=\"Edit this at Structured Data on Commons\"><img alt=\"Edit this at Structured Data on Commons\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/OOjs_UI_icon_edit-ltr-progressive.svg/20px-OOjs_UI_icon_edit-ltr-progressive.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"10\" height=\"10\" class=\"mw-file-element\" data-file-width=\"20\" data-file-height=\"20\"></a></span>",
+  "license": "CC BY-SA 4.0"
+ },
+ {
+  "q": "Pompeii Sommer photograph",
+  "title": "File:Pompeii, Casa del Fauno, RP-F-00-6074.jpg",
+  "file": "commons/search/5e45dd7787.jpg",
+  "w": 4632,
+  "h": 3854,
+  "artist": "Rijksmuseum",
+  "license": "CC0"
+ },
+ {
+  "q": "Pompeii Sommer photograph",
+  "title": "File:（Plaster Casts of Bodies, Pompeii） (IA mma plaster casts of bodies pompeii 299472).jpg",
+  "file": "commons/search/31ed917ebf.jpg",
+  "w": 3881,
+  "h": 2833,
+  "artist": "<div class=\"fn value\">\nGiorgio Sommer</div>",
+  "license": "Public domain"
+ },
+ {
+  "q": "Pompeii Forum Temple of Jupiter",
+  "title": "File:Ancient Roman Pompeii - Pompeji - Campania - Italy - July 10th 2013 - 26.jpg",
+  "file": "commons/search/961317d903.jpg",
+  "w": 5526,
+  "h": 3680,
+  "artist": "<a href=\"//commons.wikimedia.org/wiki/User:NorbertNagel\" title=\"User:NorbertNagel\">Norbert Nagel</a>",
+  "license": "CC BY-SA 3.0"
+ },
+ {
+  "q": "Pompeii Forum Temple of Jupiter",
+  "title": "File:Forum Pompei various columns.jpg",
+  "file": "commons/search/aa18d56034.jpg",
+  "w": 4207,
+  "h": 2681,
+  "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Jebulon\" title=\"User:Jebulon\">Jebulon</a>",
+  "license": "CC0"
+ },
+ {
+  "q": "Pompeii Forum Temple of Jupiter",
+  "title": "File:I08 206 Forum, Jupitertempel.jpg",
+  "file": "commons/search/1347f148ee.jpg",
+  "w": 4313,
+  "h": 2699,
   "artist": "<a href=\"https://de.wikipedia.org/wiki/User:Falk2\" class=\"extiw\" title=\"de:User:Falk2\">Falk2</a>",
   "license": "CC BY-SA 4.0"
  },
  {
-  "q": "Piazza San Francesco a Capuana",
-  "title": "File:CTP Alfa Romeo trolleybus 19 at Porta Capuana terminal in 1985.jpg",
-  "file": "commons/search/693935edf0.jpg",
-  "w": 2520,
-  "h": 1654,
-  "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Steve_Morgan\" title=\"User:Steve Morgan\">Steve Morgan</a> (Portland, Oregon, USA)",
+  "q": "Pompeii Forum Temple of Jupiter",
+  "title": "File:Pompeii, Forum with Temple of Jupiter and Arco onorario with Vesuvius in the background, 2016 (2).jpg",
+  "file": "commons/search/488d095f62.jpg",
+  "w": 4144,
+  "h": 2763,
+  "artist": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/9996363@N08\">Sarahhoa</a>",
+  "license": "CC BY-SA 2.0"
+ },
+ {
+  "q": "Pompeii Forum Temple of Jupiter",
+  "title": "File:Pompeii- Temple of Jupiter, No. 5032 (SM stf1812).png",
+  "file": "commons/search/d1b7eaed20.jpg",
+  "w": 5012,
+  "h": 3923,
+  "artist": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Giacomo_Brogi\" class=\"extiw\" title=\"w:en:Giacomo Brogi\"><span title=\"Italian photographer (1822-1881)\">Giacomo Brogi</span></a></bdi>",
+  "license": "PDM-owner"
+ },
+ {
+  "q": "Pompeii Forum Temple of Jupiter",
+  "title": "File:Pompeji-forum-jupiter-tempel.JPG",
+  "file": "commons/search/ce29637716.jpg",
+  "w": 3200,
+  "h": 2133,
+  "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Mboesch\" title=\"User:Mboesch\">Mboesch</a>",
+  "license": "CC BY-SA 3.0"
+ },
+ {
+  "q": "Pompeii Forum Temple of Jupiter",
+  "title": "File:Temple of Jupiter (Pompeii) 01.jpg",
+  "file": "commons/search/d675e044bd.jpg",
+  "w": 4747,
+  "h": 2880,
+  "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Bgag\" title=\"User:Bgag\">Bernard Gagnon</a>",
+  "license": "CC BY 4.0"
+ },
+ {
+  "q": "Pompeii Forum Temple of Jupiter",
+  "title": "File:Temple of Jupiter - Tempio di Giove (5020).jpg",
+  "file": "commons/search/5e3621a0cd.jpg",
+  "w": 5456,
+  "h": 3632,
+  "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Lion-hearted85\" title=\"User:Lion-hearted85\">Marco Ober</a>",
   "license": "CC BY-SA 4.0"
  },
  {
-  "q": "Piazza San Francesco a Capuana",
-  "title": "File:Front end of 1962 CTP Alfa Romeo trolleybus 18 in 1985.jpg",
-  "file": "commons/search/4a17ffcfeb.jpg",
-  "w": 1800,
-  "h": 2613,
-  "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Steve_Morgan\" title=\"User:Steve Morgan\">Steve Morgan</a> (Portland, Oregon, USA)",
+  "q": "Pompeii Forum Temple of Jupiter",
+  "title": "File:Temple of Jupiter 1 (15732399650).jpg",
+  "file": "commons/search/b3fe19b329.jpg",
+  "w": 4000,
+  "h": 3000,
+  "artist": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/49169223@N00\">daryl_mitchell</a> from Saskatoon, Saskatchewan, Canada",
+  "license": "CC BY-SA 2.0"
+ },
+ {
+  "q": "Pompeii Forum Temple of Jupiter",
+  "title": "File:Temple of Jupiter Pompeii.jpg",
+  "file": "commons/search/edb1b04e22.jpg",
+  "w": 4592,
+  "h": 3056,
+  "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Jebulon\" title=\"User:Jebulon\">Jebulon</a>",
+  "license": "CC0"
+ },
+ {
+  "q": "Pompeii Forum Temple of Jupiter",
+  "title": "File:Temple of Jupiter side view Pompeii.jpg",
+  "file": "commons/search/a26ebbe7bb.jpg",
+  "w": 4592,
+  "h": 3056,
+  "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Jebulon\" title=\"User:Jebulon\">Jebulon</a>",
+  "license": "CC0"
+ },
+ {
+  "q": "Pompeii street Vesuvius",
+  "title": "File:Aerial image of Pompeii and Mount Vesuvius (view from the southeast).jpg",
+  "file": "commons/search/03461c24bc.jpg",
+  "w": 5200,
+  "h": 3200,
+  "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Carsten_Steger\" title=\"User:Carsten Steger\">Carsten Steger</a>",
   "license": "CC BY-SA 4.0"
  },
  {
-  "q": "Piazza San Francesco a Capuana",
-  "title": "File:Manufacturers nameplates on front of Alfa Romeo-Aerfer-OCREN trolleybus of CTP Napoli.jpg",
-  "file": "commons/search/d5578713f1.jpg",
-  "w": 1800,
-  "h": 1163,
-  "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Steve_Morgan\" title=\"User:Steve Morgan\">Steve Morgan</a> (Portland, Oregon, USA)",
-  "license": "CC BY-SA 4.0"
+  "q": "Pompeii street Vesuvius",
+  "title": "File:Ancient Pompeii - Boscoreale - Castellammare - Pompei - Torre Annunziata - Vesuvius - Sorrento - Capri - Panorama.jpg",
+  "file": "commons/search/9f36758f48.jpg",
+  "w": 37244,
+  "h": 5018,
+  "artist": "<a href=\"//commons.wikimedia.org/wiki/User:NorbertNagel\" title=\"User:NorbertNagel\">Norbert Nagel</a>",
+  "license": "CC BY-SA 3.0"
  },
  {
-  "q": "Piazza San Francesco a Capuana",
-  "title": "File:X2.18 Porta Capuana.jpg",
-  "file": "commons/search/430ab295cd.jpg",
-  "w": 5665,
-  "h": 3681,
-  "artist": "<a href=\"https://de.wikipedia.org/wiki/User:Falk2\" class=\"extiw\" title=\"de:User:Falk2\">Falk2</a>",
-  "license": "CC BY-SA 4.0"
+  "q": "Pompeii street Vesuvius",
+  "title": "File:Mount Vesuvius from Pompeii2.jpg",
+  "file": "commons/search/5fde0fc87f.jpg",
+  "w": 4075,
+  "h": 2712,
+  "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Jebulon\" title=\"User:Jebulon\">Jebulon</a>",
+  "license": "CC0"
+ },
+ {
+  "q": "Pompeii street Vesuvius",
+  "title": "File:Mount Vesuvius from Pompeii 2.jpg",
+  "file": "commons/search/53231eb22a.jpg",
+  "w": 3072,
+  "h": 2304,
+  "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Wknight94\" title=\"User:Wknight94\">Wknight94</a>",
+  "license": "CC BY-SA 3.0"
+ },
+ {
+  "q": "Pompeii street Vesuvius",
+  "title": "File:Mount Vesuvius from Pompeii 3.jpg",
+  "file": "commons/search/5d62ec551e.jpg",
+  "w": 3072,
+  "h": 2304,
+  "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Wknight94\" title=\"User:Wknight94\">Wknight94</a>",
+  "license": "CC BY-SA 3.0"
+ },
+ {
+  "q": "Pompeii street Vesuvius",
+  "title": "File:Mount Vesuvius from Pompeii 4.jpg",
+  "file": "commons/search/eda3679c27.jpg",
+  "w": 3072,
+  "h": 2304,
+  "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Wknight94\" title=\"User:Wknight94\">Wknight94</a>",
+  "license": "CC BY-SA 3.0"
+ },
+ {
+  "q": "Pompeii street Vesuvius",
+  "title": "File:Panorama- Vesuvius and Pompeii (24148405765).jpg",
+  "file": "commons/search/f39ecf2a6c.jpg",
+  "w": 6090,
+  "h": 2374,
+  "artist": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/81043308@N00\">Takver</a> from Australia",
+  "license": "CC BY-SA 2.0"
+ },
+ {
+  "q": "Pompeii street Vesuvius",
+  "title": "File:Pompeii Forum & Mt. Vesuvius (9809063714).jpg",
+  "file": "commons/search/58dab6256c.jpg",
+  "w": 3852,
+  "h": 2469,
+  "artist": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/101561334@N08\">Gary Todd</a> from Xinzheng, China",
+  "license": "CC0"
+ },
+ {
+  "q": "Pompeii street Vesuvius",
+  "title": "File:Pompeii Forum & Mt. Vesuvius (9809458366).jpg",
+  "file": "commons/search/e053e33b12.jpg",
+  "w": 3651,
+  "h": 2468,
+  "artist": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/101561334@N08\">Gary Todd</a> from Xinzheng, China",
+  "license": "CC0"
+ },
+ {
+  "q": "Pompeii street Vesuvius",
+  "title": "File:Pompeii Ruins & Mt. Vesuvius (48442337717).jpg",
+  "file": "commons/search/a40d94acc2.jpg",
+  "w": 6000,
+  "h": 4000,
+  "artist": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/101561334@N08\">Gary Todd</a> from Xinzheng, China",
+  "license": "Public domain"
+ },
+ {
+  "q": "Pompeii street Vesuvius",
+  "title": "File:Tombs and mausoleums at Necropolis of Porta Nocera. Pompeii. Italy.jpg",
+  "file": "commons/search/6bfd73a757.jpg",
+  "w": 4148,
+  "h": 2755,
+  "artist": "<a href=\"//commons.wikimedia.org/wiki/User:%D0%92%D0%B2%D0%BB%D0%B0%D1%81%D0%B5%D0%BD%D0%BA%D0%BE\" class=\"mw-redirect\" title=\"User:Ввласенко\">Ввласенко</a>",
+  "license": "CC BY-SA 3.0"
  }
 ]
