@@ -1,0 +1,56 @@
+name: video-search
+on:
+  push:
+    paths: ['video/queries.txt']
+permissions:
+  contents: write
+jobs:
+  s:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Search Commons videos
+        run: |
+          python3 - <<'PY'
+          import json,urllib.request,urllib.parse,os,hashlib,time
+          UA={'User-Agent':'NaplesSorted/1.0 (info@getnaplessorted.com)'}
+          def get(u): return json.load(urllib.request.urlopen(urllib.request.Request(u,headers=UA)))
+          os.makedirs('video/c',exist_ok=True)
+          meta=[];seen=set()
+          for q in open('video/queries.txt').read().split('\n'):
+              q=q.strip()
+              if not q: continue
+              u='https://commons.wikimedia.org/w/api.php?'+urllib.parse.urlencode({'action':'query','format':'json','generator':'search','gsrsearch':'filetype:video '+q,'gsrnamespace':6,'gsrlimit':15,'prop':'videoinfo','viprop':'url|size|extmetadata|derivatives'})
+              try: d=get(u)
+              except Exception as e: print('ERR',q,e); continue
+              for p in (d.get('query',{}).get('pages',{}) or {}).values():
+                  if p['title'] in seen: continue
+                  seen.add(p['title'])
+                  vi=(p.get('videoinfo') or [{}])[0]; em=vi.get('extmetadata',{})
+                  dur=float(vi.get('duration') or 0)
+                  ders=vi.get('derivatives',[])
+                  best=None
+                  for dv in ders:
+                      t=dv.get('type','')
+                      h=int(dv.get('height') or 0)
+                      if 'webm' in t or 'mp4' in t:
+                          if h<=1080 and (best is None or h>int(best.get('height') or 0)): best=dv
+                  src=(best or {}).get('src') or vi.get('url')
+                  if not src: continue
+                  h=hashlib.md5(p['title'].encode()).hexdigest()[:10]
+                  ext='mp4' if src.endswith('mp4') else 'webm'
+                  fn=f'video/c/{h}.{ext}'
+                  try:
+                      data=urllib.request.urlopen(urllib.request.Request(src,headers=UA)).read()
+                      if len(data)>90_000_000: print('too big',p['title']); continue
+                      open(fn,'wb').write(data)
+                  except Exception as e: print('dl err',p['title'],e); continue
+                  meta.append({'q':q,'title':p['title'],'file':fn,'w':vi.get('width'),'h':vi.get('height'),'dur':dur,
+                    'artist':em.get('Artist',{}).get('value',''),'license':em.get('LicenseShortName',{}).get('value','')})
+                  print('ok',p['title'],len(data))
+                  time.sleep(0.5)
+          json.dump(meta,open('video/c/meta.json','w'),indent=1,ensure_ascii=False)
+          PY
+      - run: |
+          git config user.name naplessorted; git config user.email info@getnaplessorted.com
+          git add video/c; git commit -m "video search" || true; git push
