@@ -39,4 +39,4 @@ jobs:
           PY
       - run: |
           git config user.name naplessorted; git config user.email info@getnaplessorted.com
-          git add commons/search; git commit -m "commons search" || true; git push
+          git add commons/search; git commit -m "commons search" || true; git pull --rebase -q origin main && git push

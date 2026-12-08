@@ -53,4 +53,4 @@ jobs:
           PY
       - run: |
           git config user.name naplessorted; git config user.email info@getnaplessorted.com
-          git add video/c; git commit -m "video search" || true; git push
+          git add video/c; git commit -m "video search" || true; git pull --rebase -q origin main && git push

@@ -29,4 +29,4 @@ jobs:
           git config user.email info@getnaplessorted.com
           git add commons/img
           git commit -m "Commons images" || true
-          git push
+          git pull --rebase -q origin main && git push
