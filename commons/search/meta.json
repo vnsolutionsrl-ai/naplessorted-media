@@ -1,335 +1,38 @@
 [
  {
-  "q": "Pompeii amphitheatre",
-  "title": "File:Amphitheatre (Pompeii) - Arena inside.jpg",
-  "file": "commons/search/833f03693b.jpg",
-  "w": 6281,
-  "h": 4294,
-  "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Commonists\" title=\"User:Commonists\">Commonists</a>",
-  "license": "CC BY-SA 4.0"
- },
- {
-  "q": "Pompeii amphitheatre",
-  "title": "File:Amphitheatre (Pompeii) 01.jpg",
-  "file": "commons/search/5a6bdce590.jpg",
-  "w": 4787,
-  "h": 3191,
-  "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Bgag\" title=\"User:Bgag\">Bernard Gagnon</a>",
-  "license": "CC BY 4.0"
- },
- {
-  "q": "Pompeii amphitheatre",
-  "title": "File:Amphitheatre (Pompeii) 02.jpg",
-  "file": "commons/search/87b19a1e9c.jpg",
-  "w": 4926,
-  "h": 3284,
-  "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Bgag\" title=\"User:Bgag\">Bernard Gagnon</a>",
-  "license": "CC BY 4.0"
- },
- {
-  "q": "Pompeii amphitheatre",
-  "title": "File:Amphitheatre of Pompeii, Exterior, Noon.jpg",
-  "file": "commons/search/fb1ed4aa57.jpg",
-  "w": 5436,
-  "h": 3619,
-  "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Lion-hearted85\" title=\"User:Lion-hearted85\">Marco Ober</a>",
-  "license": "CC BY-SA 4.0"
- },
- {
-  "q": "Pompeii amphitheatre",
-  "title": "File:Amphitheatre of Pompeii, Exterior, Sunset.jpg",
-  "file": "commons/search/25564dfec8.jpg",
-  "w": 5456,
-  "h": 3632,
-  "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Lion-hearted85\" title=\"User:Lion-hearted85\">Marco Ober</a>",
-  "license": "CC BY-SA 4.0"
- },
- {
-  "q": "Pompeii amphitheatre",
-  "title": "File:Amphitheatre of Pompeii, Sunset (5193).jpg",
-  "file": "commons/search/b4a8861b29.jpg",
-  "w": 5456,
-  "h": 3069,
-  "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Lion-hearted85\" title=\"User:Lion-hearted85\">Marco Ober</a>",
-  "license": "CC BY-SA 4.0"
- },
- {
-  "q": "Pompeii amphitheatre",
-  "title": "File:Antigua ciudad de Pompeya, Italia, 2023-03-27, DD 230.jpg",
-  "file": "commons/search/fe350e061c.jpg",
-  "w": 8037,
-  "h": 3299,
-  "artist": "<bdi><a href=\"https://www.wikidata.org/wiki/Q28147777\" class=\"extiw\" title=\"d:Q28147777\"><span title=\"Spanish photographer\">Diego Delso</span></a></bdi>",
-  "license": "CC BY-SA 4.0"
- },
- {
-  "q": "Pompeii amphitheatre",
-  "title": "File:Antigua ciudad de Pompeya, Italia, 2023-03-27, DD 231-238 PAN.jpg",
-  "file": "commons/search/8ca97b2400.jpg",
-  "w": 15213,
-  "h": 3881,
-  "artist": "<bdi><a href=\"https://www.wikidata.org/wiki/Q28147777\" class=\"extiw\" title=\"d:Q28147777\"><span title=\"Spanish photographer\">Diego Delso</span></a></bdi>",
-  "license": "CC BY-SA 4.0"
- },
- {
-  "q": "Pompeii amphitheatre",
-  "title": "File:Antigua ciudad de Pompeya, Italia, 2023-03-27, DD 239-245 PAN.jpg",
-  "file": "commons/search/7663205e7e.jpg",
-  "w": 12558,
-  "h": 5071,
-  "artist": "<bdi><a href=\"https://www.wikidata.org/wiki/Q28147777\" class=\"extiw\" title=\"d:Q28147777\"><span title=\"Spanish photographer\">Diego Delso</span></a></bdi>",
-  "license": "CC BY-SA 4.0"
- },
- {
-  "q": "Pompeii amphitheatre",
-  "title": "File:Cryptæ Amphitheatre Pompeii.jpg",
-  "file": "commons/search/eacea4ceb5.jpg",
-  "w": 2870,
-  "h": 3533,
-  "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Jebulon\" title=\"User:Jebulon\">Jebulon</a>",
-  "license": "CC0"
- },
- {
-  "q": "Pompeii amphitheatre",
-  "title": "File:Pompeii 2021 - 07 - Amphitheatre.jpg",
-  "file": "commons/search/140a270052.jpg",
-  "w": 3456,
-  "h": 2304,
-  "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Pudelek\" title=\"User:Pudelek\">Pudelek</a>",
-  "license": "CC BY-SA 4.0"
- },
- {
-  "q": "Pompeii amphitheatre",
-  "title": "File:Pompeii Amphitheatre from inside.jpg",
-  "file": "commons/search/df5380a935.jpg",
-  "w": 4428,
-  "h": 2504,
-  "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Jebulon\" title=\"User:Jebulon\">Jebulon</a>",
-  "license": "CC0"
- },
- {
-  "q": "Via dell'Abbondanza Pompei",
-  "title": "File:Pompei, Via dell'Abbondanza - panoramio.jpg",
-  "file": "commons/search/08739ed3f4.jpg",
-  "w": 4752,
-  "h": 3168,
-  "artist": "<a rel=\"nofollow\" class=\"external text\" href=\"https://web.archive.org/web/20161029173231/http://www.panoramio.com/user/410152?with_photo_id=24349936\">Carlo Pelagalli</a>",
-  "license": "CC BY-SA 3.0"
- },
- {
-  "q": "Via dell'Abbondanza Pompei",
-  "title": "File:Pompei, via dell'Abbondanza - panoramio.jpg",
-  "file": "commons/search/1930ded5ac.jpg",
-  "w": 3168,
-  "h": 4752,
-  "artist": "<a rel=\"nofollow\" class=\"external text\" href=\"https://web.archive.org/web/20161013134424/http://www.panoramio.com/user/410152?with_photo_id=24361844\">Carlo Pelagalli</a>",
-  "license": "CC BY-SA 3.0"
- },
- {
-  "q": "Via dell'Abbondanza Pompei",
-  "title": "File:Pompei, via dell'abbondanza, affreschi e iscrizioni.jpg",
-  "file": "commons/search/a73e89ac17.jpg",
-  "w": 3456,
-  "h": 2304,
-  "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Sailko\" title=\"User:Sailko\">Sailko</a>",
-  "license": "CC BY-SA 4.0"
- },
- {
-  "q": "Via dell'Abbondanza Pompei",
-  "title": "File:Pompei, via dell'abbondanza, altarino con fallo eretto alato.jpg",
-  "file": "commons/search/54e1cb5c3c.jpg",
-  "w": 2802,
-  "h": 3234,
-  "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Sailko\" title=\"User:Sailko\">Sailko</a>",
-  "license": "CC BY-SA 4.0"
- },
- {
-  "q": "Via dell'Abbondanza Pompei",
-  "title": "File:Pompei. Quadrivio della Via di Stabia Via dell'Abbondanza. Wellcome M0003609.jpg",
-  "file": "commons/search/4dedd306e6.jpg",
-  "w": 4124,
-  "h": 2908,
-  "artist": "",
-  "license": "CC BY 4.0"
- },
- {
-  "q": "Via dell'Abbondanza Pompei",
-  "title": "File:Pompei (28968737872).jpg",
-  "file": "commons/search/b28de010f0.jpg",
-  "w": 3264,
-  "h": 2448,
-  "artist": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/44435370@N05\">sébastien amiet;l</a>",
-  "license": "CC BY 2.0"
- },
- {
-  "q": "Via dell'Abbondanza Pompei",
-  "title": "File:Pompei Via dell'abbondanza near Porta di Sarno - panoramio.jpg",
-  "file": "commons/search/5bab242fdd.jpg",
+  "q": "Marechiaro Napoli",
+  "title": "File:Marechiaro - panoramio.jpg",
+  "file": "commons/search/3110ae8f56.jpg",
   "w": 2048,
-  "h": 1536,
-  "artist": "<a rel=\"nofollow\" class=\"external text\" href=\"https://web.archive.org/web/20160310131745/http://www.panoramio.com/user/378735?with_photo_id=1793067\">piero drago</a>",
+  "h": 1152,
+  "artist": "<a rel=\"nofollow\" class=\"external text\" href=\"https://web.archive.org/web/20161027203153/http://www.panoramio.com/user/122259?with_photo_id=103890779\">Antonio Manfredonio</a>",
   "license": "CC BY-SA 3.0"
  },
  {
-  "q": "Via dell'Abbondanza Pompei",
-  "title": "File:Via dell'Abbondanza 2.JPG",
-  "file": "commons/search/53b28e5596.jpg",
-  "w": 2048,
-  "h": 1536,
-  "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Mentnafunangann\" class=\"mw-redirect\" title=\"User:Mentnafunangann\">Mentnafunangann</a>",
+  "q": "Marechiaro Napoli",
+  "title": "File:Marechiaro - panoramio (1).jpg",
+  "file": "commons/search/4e45400712.jpg",
+  "w": 2750,
+  "h": 1143,
+  "artist": "<a rel=\"nofollow\" class=\"external text\" href=\"https://web.archive.org/web/20161028161955/http://www.panoramio.com/user/122259?with_photo_id=103890780\">Antonio Manfredonio</a>",
   "license": "CC BY-SA 3.0"
  },
  {
-  "q": "Via dell'Abbondanza Pompei",
-  "title": "File:Via dell'Abbondanza te Pompeï Strada dell'Abondanza (titel op object), RP-F-F07174.jpg",
-  "file": "commons/search/1fa89cf0a9.jpg",
-  "w": 4644,
-  "h": 2470,
-  "artist": "Rijksmuseum",
-  "license": "CC0"
- },
- {
-  "q": "Via dell'Abbondanza Pompei",
-  "title": "File:Улица Изобилия (Via dell'Abbondanza), вид в сторону Форума - panoramio.jpg",
-  "file": "commons/search/fc25724ff7.jpg",
-  "w": 5184,
-  "h": 3456,
-  "artist": "<a rel=\"nofollow\" class=\"external text\" href=\"https://web.archive.org/web/20161102094208/http://www.panoramio.com/user/1209577?with_photo_id=97616846\">tiger rus</a>",
-  "license": "CC BY 3.0"
- },
- {
-  "q": "Spaccanapoli Napoli",
-  "title": "File:00 napoli turismo.jpg",
-  "file": "commons/search/0fdf0f2860.jpg",
-  "w": 2645,
-  "h": 3464,
-  "artist": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Naples_in_the_World&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Naples in the World (page does not exist)\">Naples in the World</a>",
-  "license": "CC BY-SA 4.0"
- },
- {
-  "q": "Spaccanapoli Napoli",
-  "title": "File:Naples spaccanapoli.JPG",
-  "file": "commons/search/9b768f7cfc.jpg",
-  "w": 1851,
-  "h": 2756,
-  "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Velvet\" title=\"User:Velvet\">Velvet</a>",
-  "license": "CC BY-SA 3.0"
- },
- {
-  "q": "Spaccanapoli Napoli",
-  "title": "File:Napoli - Spaccanapoli (17340842723).jpg",
-  "file": "commons/search/e8c7e38d31.jpg",
-  "w": 4264,
-  "h": 2065,
-  "artist": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/125387706@N06\">Alpha 350</a> from Hungary",
-  "license": "CC BY 2.0"
- },
- {
-  "q": "Spaccanapoli Napoli",
-  "title": "File:Napoli - Via San Biagio dei librai (Spaccanapoli).JPG",
-  "file": "commons/search/20e569f56f.jpg",
-  "w": 1944,
-  "h": 2765,
-  "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Luca_Aless\" title=\"User:Luca Aless\">Luca Aless</a>",
-  "license": "CC BY-SA 4.0"
- },
- {
-  "q": "Spaccanapoli Napoli",
-  "title": "File:Palazzo Marigliano - Congiura di Macchia.jpg",
-  "file": "commons/search/841228438e.jpg",
-  "w": 1840,
-  "h": 1480,
-  "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Demiurgo\" title=\"User:Demiurgo\">Demiurgo</a>",
-  "license": "CC BY-SA 4.0"
- },
- {
-  "q": "Spaccanapoli Napoli",
-  "title": "File:Palazzo Marigliano - Costanza di Chiaromonte.jpg",
-  "file": "commons/search/caa0f50dfd.jpg",
-  "w": 1840,
-  "h": 1480,
-  "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Demiurgo\" title=\"User:Demiurgo\">Demiurgo</a>",
-  "license": "CC BY-SA 4.0"
- },
- {
-  "q": "Spaccanapoli Napoli",
-  "title": "File:Palazzo Spaccanapoli.JPG",
-  "file": "commons/search/229f2d1545.jpg",
-  "w": 2560,
-  "h": 1920,
-  "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Baku\" title=\"User:Baku\">Baku</a>",
-  "license": "CC BY-SA 4.0"
- },
- {
-  "q": "Spaccanapoli Napoli",
-  "title": "File:Spaccanapoli da s Elmo 1050131.JPG",
-  "file": "commons/search/e79ba1b88c.jpg",
-  "w": 2816,
-  "h": 2112,
-  "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Lalupa\" title=\"User:Lalupa\">Lalupa</a>",
-  "license": "CC BY 3.0"
- },
- {
-  "q": "Via dei Tribunali Napoli",
-  "title": "File:Napoli-Via Tribunali.jpg",
-  "file": "commons/search/2ed12e5da4.jpg",
-  "w": 2484,
-  "h": 3313,
+  "q": "Marechiaro Napoli",
+  "title": "File:Napoli - Marechiaro.jpg",
+  "file": "commons/search/c0a1626e85.jpg",
+  "w": 2616,
+  "h": 3488,
   "artist": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/13428228@N07\">Armando Mancini</a>",
   "license": "CC BY-SA 2.0"
  },
  {
-  "q": "Via dei Tribunali Napoli",
-  "title": "File:Napoli - Via dei Tribunali e campanile S. Pietro a Majella.JPG",
-  "file": "commons/search/371bfab6bb.jpg",
-  "w": 1985,
-  "h": 2634,
-  "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Luca_Aless\" title=\"User:Luca Aless\">Luca Aless</a>",
-  "license": "CC BY-SA 4.0"
- },
- {
-  "q": "Via dei Tribunali Napoli",
-  "title": "File:Pal via tribunali n. 305.JPG",
-  "file": "commons/search/b330175b7d.jpg",
-  "w": 2304,
-  "h": 3072,
-  "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Baku\" title=\"User:Baku\">Baku</a>",
-  "license": "CC BY-SA 3.0"
- },
- {
-  "q": "Via dei Tribunali Napoli",
-  "title": "File:Palazzo d'Avalos o della Guardia. Napoli - Via dei Tribunali.jpg",
-  "file": "commons/search/2402ad0ee3.jpg",
-  "w": 3534,
-  "h": 2651,
+  "q": "Marechiaro Napoli",
+  "title": "File:Napoli - Marechiaro2.jpg",
+  "file": "commons/search/22af9577b9.jpg",
+  "w": 3550,
+  "h": 2663,
   "artist": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/13428228@N07\">Armando Mancini</a>",
   "license": "CC BY-SA 2.0"
- },
- {
-  "q": "Via dei Tribunali Napoli",
-  "title": "File:Sofia Loren, via dei Tribunali, Napoli.jpg",
-  "file": "commons/search/478a7a58dd.jpg",
-  "w": 3024,
-  "h": 4032,
-  "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Codas\" title=\"User:Codas\">Codas</a>",
-  "license": "CC BY-SA 4.0"
- },
- {
-  "q": "Via dei Tribunali Napoli",
-  "title": "File:Via dei Tribunali - Napoli 2013-05-16.jpg",
-  "file": "commons/search/ee02aadc8e.jpg",
-  "w": 2476,
-  "h": 3815,
-  "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Berthold_Werner\" title=\"User:Berthold Werner\">Berthold Werner</a>",
-  "license": "CC BY-SA 3.0"
- },
- {
-  "q": "Via dei Tribunali Napoli",
-  "title": "File:Via dei Tribunali Napoli.jpg",
-  "file": "commons/search/67a6fdffc6.jpg",
-  "w": 2736,
-  "h": 3472,
-  "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Mattia_Luigi_Nappi\" title=\"User:Mattia Luigi Nappi\">Mattia Luigi Nappi</a>",
-  "license": "CC BY-SA 3.0"
  }
 ]
