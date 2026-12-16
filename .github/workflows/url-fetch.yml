@@ -1,0 +1,26 @@
+name: url-fetch
+on:
+  push:
+    paths: ['fetch/urls.txt']
+permissions:
+  contents: write
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download
+        run: |
+          while IFS='|' read -r out url; do
+            [ -z "$out" ] && continue
+            mkdir -p "$(dirname "$out")"
+            curl -sSL --fail -o "$out" "$url" || echo "fail $out"
+            ls -l "$out" || true
+          done < fetch/urls.txt
+      - name: Commit
+        run: |
+          git config user.name naplessorted
+          git config user.email info@getnaplessorted.com
+          git add -A ig || true
+          git commit -m "Fetched files" || true
+          git pull --rebase -q origin main && git push
