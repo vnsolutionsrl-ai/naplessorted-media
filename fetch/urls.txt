@@ -1,3 +1,2 @@
-ig/2026-12-17-reel-portalba/clip/mx-32415.mp4|https://assets.mixkit.co/videos/32415/32415-1080.mp4
-ig/2026-12-17-reel-portalba/clip/mx-42481.mp4|https://assets.mixkit.co/videos/42481/42481-1080.mp4
-ig/2026-12-17-reel-portalba/clip/mx-42480.mp4|https://assets.mixkit.co/videos/42480/42480-1080.mp4
+ig/2026-12-17-reel-portalba/clip/us-pizza-oven.jpg|https://unsplash.com/photos/9xWl_zhIcS4/download?force=true
+ig/2026-12-17-reel-portalba/clip/mx-32415.mp4|https://assets.mixkit.co/videos/32415/32415-720.mp4
