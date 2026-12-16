@@ -1,8 +1,5 @@
-Spanish Quarters Naples
-Quartieri Spagnoli
-Teatro Trianon
-Sannazaro theatre Naples
-Naples Christmas lights street
-Napoli luminarie
-Naples alley laundry
-Piazza Calenda Napoli
+incategory:"Tombola (game)"
+incategory:"Quartieri Spagnoli"
+incategory:"Teatro Sannazaro"
+incategory:"Christmas in Naples"
+incategory:"Smorfia"
