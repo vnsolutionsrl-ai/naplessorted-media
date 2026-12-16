@@ -1,12 +1,3 @@
-ig/2026-12-17-reel-portalba/clip/mx-43964.mp4|https://assets.mixkit.co/videos/43964/43964-1080.mp4
-ig/2026-12-17-reel-portalba/clip/mx-43962.mp4|https://assets.mixkit.co/videos/43962/43962-1080.mp4
-ig/2026-12-17-reel-portalba/clip/mx-4043.mp4|https://assets.mixkit.co/videos/4043/4043-1080.mp4
-ig/2026-12-17-reel-portalba/clip/mx-43995.mp4|https://assets.mixkit.co/videos/43995/43995-1080.mp4
-ig/2026-12-17-reel-portalba/clip/mx-4295.mp4|https://assets.mixkit.co/videos/4295/4295-1080.mp4
-ig/2026-12-17-reel-portalba/clip/px-35116825.mp4|https://www.pexels.com/download/video/35116825/
-ig/2026-12-17-reel-portalba/clip/px-41222923.mp4|https://www.pexels.com/download/video/41222923/
-ig/2026-12-17-reel-portalba/clip/px-17721592.mp4|https://www.pexels.com/download/video/17721592/
-ig/2026-12-17-reel-portalba/clip/px-31952997.mp4|https://www.pexels.com/download/video/31952997/
-ig/2026-12-17-reel-portalba/clip/px-35562836.mp4|https://www.pexels.com/download/video/35562836/
-ig/2026-12-17-reel-portalba/clip/px-35562839.mp4|https://www.pexels.com/download/video/35562839/
-ig/2026-12-17-reel-portalba/clip/px-16668271.mp4|https://www.pexels.com/download/video/16668271/
+ig/2026-12-17-reel-portalba/clip/mx-32415.mp4|https://assets.mixkit.co/videos/32415/32415-1080.mp4
+ig/2026-12-17-reel-portalba/clip/mx-42481.mp4|https://assets.mixkit.co/videos/42481/42481-1080.mp4
+ig/2026-12-17-reel-portalba/clip/mx-42480.mp4|https://assets.mixkit.co/videos/42480/42480-1080.mp4
