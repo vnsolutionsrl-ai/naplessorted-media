@@ -1,1 +1,12 @@
-ig/2026-12-tombola/ai-panariello.jpg|https://elevenlabsusercontent.com/database/workspace/f6fa2535709f48bf8c75ef6a15257e20/content_generation/FA9cK9sF7fxX9BDRnQrV/z2aQWHrVg1L0vbIIn1C9/content.jpg?response-content-disposition=attachment%3B%20filename%3D%22ElevenLabs_image_seedream-4_Photorealistic%20_2026-12-16T14%3A59%3A14.jpg%22%3B%20filename%2A%3DUTF-8%27%27ElevenLabs_image_seedream-4_Photorealistic%2520_2026-12-16T14%253A59%253A14.jpg&Expires=1797440400&KeyName=assets-cdn-key-1&Signature=PqnlkvTH8gcc7AbCcWyFYg3ae-c=
+ig/2026-12-17-reel-portalba/clip/mx-43964.mp4|https://assets.mixkit.co/videos/43964/43964-1080.mp4
+ig/2026-12-17-reel-portalba/clip/mx-43962.mp4|https://assets.mixkit.co/videos/43962/43962-1080.mp4
+ig/2026-12-17-reel-portalba/clip/mx-4043.mp4|https://assets.mixkit.co/videos/4043/4043-1080.mp4
+ig/2026-12-17-reel-portalba/clip/mx-43995.mp4|https://assets.mixkit.co/videos/43995/43995-1080.mp4
+ig/2026-12-17-reel-portalba/clip/mx-4295.mp4|https://assets.mixkit.co/videos/4295/4295-1080.mp4
+ig/2026-12-17-reel-portalba/clip/px-35116825.mp4|https://www.pexels.com/download/video/35116825/
+ig/2026-12-17-reel-portalba/clip/px-41222923.mp4|https://www.pexels.com/download/video/41222923/
+ig/2026-12-17-reel-portalba/clip/px-17721592.mp4|https://www.pexels.com/download/video/17721592/
+ig/2026-12-17-reel-portalba/clip/px-31952997.mp4|https://www.pexels.com/download/video/31952997/
+ig/2026-12-17-reel-portalba/clip/px-35562836.mp4|https://www.pexels.com/download/video/35562836/
+ig/2026-12-17-reel-portalba/clip/px-35562839.mp4|https://www.pexels.com/download/video/35562839/
+ig/2026-12-17-reel-portalba/clip/px-16668271.mp4|https://www.pexels.com/download/video/16668271/
