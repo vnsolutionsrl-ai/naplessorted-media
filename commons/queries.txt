@@ -1,6 +1,4 @@
-Port'Alba
-Piazza Dante Napoli
-incategory:"Port'Alba (Naples)"
-incategory:"Piazza Dante (Naples)"
-Via Port'Alba libri
-Francesco Petrarca
+Galleria Principe di Napoli
+incategory:"Galleria Principe di Napoli"
+Antica Pizzeria Port'Alba
+Via Port'Alba Napoli sera
