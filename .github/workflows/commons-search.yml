@@ -26,7 +26,7 @@ jobs:
               except Exception as e: print('ERR',q,e); continue
               for p in (d.get('query',{}).get('pages',{}) or {}).values():
                   ii=p['imageinfo'][0]; em=ii.get('extmetadata',{})
-                  if ii.get('width',0)<1800: continue
+                  if ii.get('width',0)<1200: continue
                   h=hashlib.md5(p['title'].encode()).hexdigest()[:10]
                   fn=f'commons/search/{h}.jpg'
                   try:
