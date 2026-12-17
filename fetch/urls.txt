@@ -1,2 +1,3 @@
-ig/2026-12-19-salerno/src/alberibianchi.jpg|https://upload.wikimedia.org/wikipedia/commons/0/0f/Luci_d%27artista_-_Salerno_-_2012_1209_190529.JPG
-ig/2026-12-19-salerno/src/cigno.jpg|https://upload.wikimedia.org/wikipedia/commons/f/f3/Luci_d%27artista_-_Salerno_-_2011_1209_181829.JPG
+ig/2026-12-19-salerno/src/corso.jpg|https://upload.wikimedia.org/wikipedia/commons/a/a8/SalernoCorso.jpg
+ig/2026-12-19-salerno/src/duomo.jpg|https://upload.wikimedia.org/wikipedia/commons/3/3f/SALERNO_DUOMO_NATALE.jpg
+ig/2026-12-19-salerno/src/genovese.jpg|https://upload.wikimedia.org/wikipedia/commons/e/ed/SalernoPalazzoGenovesi.jpg
