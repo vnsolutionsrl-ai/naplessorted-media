@@ -1,10 +1,4 @@
-ig/2026-12-20-vongole/src/cover.jpg|https://upload.wikimedia.org/wikipedia/commons/7/70/Spaghetti_alle_vongole.jpg
-ig/2026-12-20-vongole/src/clams.jpg|https://upload.wikimedia.org/wikipedia/commons/e/e1/Ameixa_fina_2.jpg
-ig/2026-12-20-vongole/src/rossi.jpg|https://upload.wikimedia.org/wikipedia/commons/c/ca/Spaghetti_alle_vongole_napolitano.JPG
-ig/2026-12-20-vongole/src/vermicelli.jpg|https://upload.wikimedia.org/wikipedia/commons/1/18/Vermicelli_alle_vongole_lupino.jpg
-ig/2026-12-20-vongole/src/pan.jpg|https://upload.wikimedia.org/wikipedia/commons/9/9a/Spaghetti_Vongole.jpg
-ig/2026-12-20-vongole/src/prezzemolo.jpg|https://upload.wikimedia.org/wikipedia/commons/7/74/Spaghetti_alle_vongole_con_prezzemolo.jpg
-ig/2026-12-20-vongole/src/tokyo.jpg|https://upload.wikimedia.org/wikipedia/commons/8/88/Spaghetti_Vongole_by_ayustety_in_Ginza%2C_Tokyo.jpg
-ig/2026-12-20-vongole/src/rosso2.jpg|https://upload.wikimedia.org/wikipedia/commons/c/c8/Spaghetti_alle_vongole_a_un_restaurant_itali%C3%A0_de_X%C3%A0bia.jpg
-ig/2026-12-20-vongole/src/linguine.jpg|https://upload.wikimedia.org/wikipedia/commons/e/ee/Linguine-alle-vongole.jpg
-ig/2026-12-20-vongole/src/portanolana.jpg|https://upload.wikimedia.org/wikipedia/commons/4/43/Porta_Nolana%2C_Napoli.jpg
+ig/2026-12-20-vongole/src/c9.jpg|https://upload.wikimedia.org/wikipedia/commons/0/0b/Pasta_Vongole_01_(RaBoe).jpg
+ig/2026-12-20-vongole/src/c1.jpg|https://upload.wikimedia.org/wikipedia/commons/e/ee/Spaghetti_Vongole_by_Jason_Hutchens.jpg
+ig/2026-12-20-vongole/src/c2.jpg|https://upload.wikimedia.org/wikipedia/commons/e/e1/Spaghetti_con_Vongole_by_naotakem.jpg
+ig/2026-12-20-vongole/src/c31.jpg|https://upload.wikimedia.org/wikipedia/commons/6/60/Pasta_alle_Vongole_-_Wiki_Loves_Sicilia.jpg
