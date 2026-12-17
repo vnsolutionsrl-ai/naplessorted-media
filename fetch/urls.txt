@@ -1,8 +1,7 @@
-ig/2026-12-19-salerno/src/mare.jpg|https://upload.wikimedia.org/wikipedia/commons/thumb/8/88/Luci_D%27Artista.jpg/2000px-Luci_D%27Artista.jpg
-ig/2026-12-19-salerno/src/fenicotteri.jpg|https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/Luci_D%27Artista_2.jpg/2000px-Luci_D%27Artista_2.jpg
-ig/2026-12-19-salerno/src/sistemasolare.jpg|https://upload.wikimedia.org/wikipedia/commons/a/a4/Lucidartista2012Salerno.jpg
-ig/2026-12-19-salerno/src/albero.jpg|https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/Luci_d%27artista_-_Salerno_-_2012_1209_195620.JPG/1500px-Luci_d%27artista_-_Salerno_-_2012_1209_195620.JPG
-ig/2026-12-19-salerno/src/rotonda.jpg|https://upload.wikimedia.org/wikipedia/commons/thumb/4/48/SalernoLaRotondaOnChristmas2007.jpg/2000px-SalernoLaRotondaOnChristmas2007.jpg
-ig/2026-12-19-salerno/src/castello.jpg|https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/SalernoArechiCastleFromViaRomaByNight.JPG/2000px-SalernoArechiCastleFromViaRomaByNight.JPG
-ig/2026-12-19-salerno/src/procida.jpg|https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/SalernoViaDaProcidaOnChristhmas.JPG/1500px-SalernoViaDaProcidaOnChristhmas.JPG
-ig/2026-12-19-salerno/src/viaroma.jpg|https://upload.wikimedia.org/wikipedia/commons/thumb/4/48/SalernoViaRomaOnChristmas2007.jpg/2000px-SalernoViaRomaOnChristmas2007.jpg
+ig/2026-12-19-salerno/src/mare.jpg|https://upload.wikimedia.org/wikipedia/commons/8/88/Luci_D%27Artista.jpg
+ig/2026-12-19-salerno/src/fenicotteri.jpg|https://upload.wikimedia.org/wikipedia/commons/7/7e/Luci_D%27Artista_2.jpg
+ig/2026-12-19-salerno/src/albero.jpg|https://upload.wikimedia.org/wikipedia/commons/a/a9/Luci_d%27artista_-_Salerno_-_2012_1209_195620.JPG
+ig/2026-12-19-salerno/src/rotonda.jpg|https://upload.wikimedia.org/wikipedia/commons/4/48/SalernoLaRotondaOnChristmas2007.jpg
+ig/2026-12-19-salerno/src/castello.jpg|https://upload.wikimedia.org/wikipedia/commons/8/81/SalernoArechiCastleFromViaRomaByNight.JPG
+ig/2026-12-19-salerno/src/procida.jpg|https://upload.wikimedia.org/wikipedia/commons/d/d3/SalernoViaDaProcidaOnChristhmas.JPG
+ig/2026-12-19-salerno/src/viaroma.jpg|https://upload.wikimedia.org/wikipedia/commons/4/48/SalernoViaRomaOnChristmas2007.jpg
