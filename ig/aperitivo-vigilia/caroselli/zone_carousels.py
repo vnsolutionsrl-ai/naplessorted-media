@@ -53,6 +53,17 @@ def pager(i, n, light=True):
 
 
 RUB = '<div class="rub">WHERE NEAPOLITANS GO OUT</div>'
+GLASS = ('<svg width="34" height="40" viewBox="0 0 34 40"><path d="M5 3h24l-3 15c-1 5-5 8-9 8s-8-3-9-8z" fill="#E8762B"/>'
+         '<path d="M6 8h22" stroke="#fff" stroke-width="2" opacity=".6"/><path d="M17 26v9M10 37h14" stroke="#B3261E" stroke-width="3" stroke-linecap="round"/></svg>')
+
+
+def zpol(z):
+    if not z.get('pol'):
+        return ''
+    img, pos, cap = z['pol']
+    return (f'<div class="pol" style="left:790px;top:120px;width:230px;padding:12px 12px 52px;transform:rotate(5deg);z-index:5">'
+            f'<div class="im" style="width:206px;height:240px;background-image:url(\'{img}\');background-position:{pos}"></div>'
+            f'<div class="cap" style="font-size:30px;bottom:8px">{cap}</div></div>')
 
 
 def cover(c, n):
@@ -64,7 +75,7 @@ def cover(c, n):
     return f'''<section class="pg">{PAPER}
 <div class="photo" style="background-image:url('{c['bg']}');background-position:{c['bgpos']}"></div><div class="shade"></div>{lights()}
 <div class="rub" style="top:200px">WHERE NEAPOLITANS GO OUT</div>{pol}
-<div class="tit"><h1>Christmas Eve<br><i>aperitivo</i></h1><p>{c['sub']}</p></div>
+<div class="tit"><p class="eb">Christmas Eve aperitivo</p><h1>{c['title']}</h1></div>
 <div class="stamp"><b>24</b><span>DEC</span></div>
 <div class="hand">{c['hand']} <span>&#10141;</span></div>{TILES}
 <div class="credit">{c.get('credit','')}</div>
@@ -73,13 +84,13 @@ def cover(c, n):
 
 def zone(z, i, n):
     rows = ''
-    for k, (name, town, handle) in enumerate(z['venues'], 1):
+    for k, (name, town, handle) in enumerate(sorted(z['venues'], key=lambda v: v[0].lower()), 1):
         sub = (f'{town} · ' if town else '') + f'<b>@{handle}</b>'
-        rows += f'<div class="v"><div class="num">{k}</div><div><div class="vn">{name}</div><div class="vs">{sub}</div></div></div>'
+        rows += f'<div class="v"><div class="num">{GLASS}</div><div><div class="vn">{name}</div><div class="vs">{sub}</div></div></div>'
     return f'''<section class="pg">{PAPER}
 <div class="hero" style="background-image:url('{z['img']}');background-position:{z['pos']}"></div>
 {RUB}{pager(i, n)}
-<div class="zt"><div class="zn">Zone {z['num']}</div><h2>{z['name']}</h2><div class="zw">{z['where']}</div></div>
+{zpol(z)}<div class="zt"><div class="zn">Zone {z['num']} of 10</div><h2>{z['name']}</h2><div class="zw">{z['where']}</div></div>
 <div class="list">{rows}</div>
 <div class="hand2">{z['hand']}</div>
 <div class="credit" style="color:{MUT}">{z.get('credit','')}</div>
@@ -111,14 +122,14 @@ def getting(g, i, n):
 <div class="rub" style="top:64px">WHERE NEAPOLITANS GO OUT</div>{pager(i, n, False)}
 <div class="ptit"><h2>Getting there <i>from Naples</i></h2><p>{g['lead']}</p></div>
 <div class="glist">{items}</div>
-<div class="hand2" style="bottom:130px">{g['hand']}</div>{TILES}
+{TILES}
 </section>'''
 
 
 def final(f, i, n):
     return f'''<section class="pg">{PAPER}{lights()}
 {pager(i, n, False)}
-<div class="fq"><div class="fz">{f['zones']}</div><h2>{f['q']}</h2><p>Tell us in the comments.</p></div>
+<div class="fq"><div class="fz">{f['zones']}</div><h2>{f['q']}</h2><p>{f['sub']}</p></div>
 <div class="save">Save it · <span>Salvalo</span></div>
 <div class="site">Visit our site · <span>Visita il nostro sito</span><br><b>getnaplessorted.com</b></div>
 <div class="stamp" style="left:820px;top:1010px"><b>24</b><span>DEC</span></div>{TILES}
@@ -136,48 +147,48 @@ CSS = f'''
 .shade{{position:absolute;left:0;top:0;width:1080px;height:800px;z-index:2;clip-path:{torn(93, 7)};background:linear-gradient(rgba(20,10,5,.3),transparent 30%)}}
 .rub{{position:absolute;left:56px;top:56px;z-index:6;background:{RED};color:#fff;font:700 22px Bric;letter-spacing:.06em;padding:12px 22px;border-radius:40px;transform:rotate(-2deg);box-shadow:0 4px 10px rgba(0,0,0,.2)}}
 .tit{{position:absolute;left:66px;top:792px;z-index:4;color:{INK}}}
-.tit h1{{font:400 116px/.9 Inst;letter-spacing:-.01em}} .tit h1 i{{color:{RED}}}
-.tit p{{margin-top:26px;font:600 42px/1.2 Bric;color:#3C2C1E;font-stretch:90%}}
+.tit h1{{font:400 112px/.92 Inst;letter-spacing:-.01em;margin-top:14px}} .tit h1 i{{color:{RED}}}
+.tit .eb{{font:700 34px Bric;color:{RED};letter-spacing:.01em}}
 .pol{{position:absolute;left:712px;top:430px;width:330px;background:#fff;padding:18px 18px 70px;box-shadow:0 14px 30px rgba(40,25,10,.35);transform:rotate(5deg);z-index:5}}
 .pol .im{{width:294px;height:294px;background-size:cover;background-repeat:no-repeat}}
 .pol .cap{{position:absolute;left:0;right:0;bottom:12px;text-align:center;font:700 40px Cav;color:#2b1f14}}
 .stamp{{position:absolute;left:850px;top:1000px;width:150px;height:150px;border-radius:50%;border:4px dashed {RED};color:{RED};display:flex;flex-direction:column;align-items:center;justify-content:center;transform:rotate(-12deg);z-index:4;background:rgba(241,230,207,.6)}}
 .stamp b{{font:400 66px/1 Inst}} .stamp span{{font:800 15px Bric;letter-spacing:.2em}}
 .hand{{position:absolute;left:66px;top:1150px;z-index:4;font:700 46px Cav;color:{RED};transform:rotate(-1.5deg)}} .hand span{{font-family:Bric;font-weight:700}}
-.credit{{position:absolute;right:20px;bottom:96px;z-index:4;font:500 15px Bric;color:#6B5A45;opacity:.85}}
-.hero{{position:absolute;left:0;top:0;width:1080px;height:520px;z-index:2;clip-path:{torn(95, 11)};background-size:cover;background-repeat:no-repeat}}
-.hero::after{{content:'';position:absolute;inset:0;background:linear-gradient(rgba(20,12,6,.25),transparent 30%,transparent 45%,rgba(20,12,6,.7))}}
+.credit{{position:absolute;right:24px;bottom:100px;z-index:4;font:500 20px Bric;color:#6B5A45;opacity:.85}}
+.hero{{position:absolute;left:0;top:0;width:1080px;height:520px;z-index:2;clip-path:{torn(95, 11)};background-size:cover;background-repeat:no-repeat;filter:saturate(1.06) contrast(1.04) sepia(.08)}}
+.hero::after{{content:'';position:absolute;inset:0;background:linear-gradient(rgba(20,12,6,.25),transparent 30%,transparent 40%,rgba(20,12,6,.85))}}
 .zt{{position:absolute;left:56px;right:56px;bottom:870px;z-index:4;color:#fff;text-shadow:0 2px 14px rgba(0,0,0,.45)}}
-.zn{{font:700 26px Bric;letter-spacing:.04em;color:#FFE08A}}
-.zt h2{{font:400 84px/.98 Inst;margin-top:4px}}
-.zw{{font:600 27px Bric;margin-top:8px;opacity:.95}}
+.zn{{font:700 30px Bric;letter-spacing:.04em;color:#FFE08A}}
+.zt h2{{font:400 80px/.98 Inst;margin-top:4px}}
+.zw{{font:600 30px Bric;margin-top:8px;opacity:.95}}
 .list{{position:absolute;left:56px;right:56px;top:556px;z-index:3}}
 .v{{display:flex;align-items:center;gap:26px;height:122px;border-bottom:2px dashed rgba(107,90,69,.28)}}
 .v:last-child{{border-bottom:0}}
-.num{{flex:none;width:68px;height:68px;border-radius:50%;background:{RED};color:#fff;display:flex;align-items:center;justify-content:center;font:400 44px/1 Inst;box-shadow:0 4px 10px rgba(80,20,10,.25)}}
+.num{{flex:none;width:68px;height:68px;border-radius:50%;background:#FBF4E3;border:3px solid {RED};color:#fff;display:flex;align-items:center;justify-content:center;font:400 44px/1 Inst;box-shadow:0 4px 10px rgba(80,20,10,.25)}}
 .vn{{font:700 38px/1.1 Bric;letter-spacing:-.01em}}
-.vs{{margin-top:6px;font:500 25px/1.25 Bric;color:{MUT}}} .vs b{{color:{RED};font-weight:700}}
+.vs{{margin-top:6px;font:500 29px/1.25 Bric;color:{MUT}}} .vs b{{color:{RED};font-weight:700}}
 .hand2{{position:absolute;left:56px;bottom:44px;z-index:3;font:700 42px Cav;color:{RED};transform:rotate(-1deg)}}
 .ptit{{position:absolute;left:66px;top:170px;z-index:4}}
 .ptit h2{{font:400 96px/.95 Inst}} .ptit h2 i{{color:{RED}}}
 .ptit p{{margin-top:22px;font:500 32px/1.35 Bric;color:#3C2C1E}}
 .steps{{position:absolute;left:66px;right:66px;top:500px;z-index:4}}
-.st{{display:flex;gap:28px;margin-bottom:44px}}
+.st{{display:flex;gap:28px;margin-bottom:60px}}
 .dot{{flex:none;width:76px;height:76px;border-radius:50%;border:4px solid {RED};color:{RED};display:flex;align-items:center;justify-content:center;font:400 46px/1 Inst;background:#FBF4E3}}
 .when{{font:700 34px Cav;color:{RED}}}
 .sh{{font:700 38px/1.1 Bric;margin-top:2px}}
-.sb{{font:500 29px/1.35 Bric;color:#3C2C1E;margin-top:8px;max-width:820px}}
-.glist{{position:absolute;left:66px;right:66px;top:440px;z-index:4}}
-.gi{{background:#fffdf7;border-radius:6px;padding:26px 30px;margin-bottom:26px;box-shadow:0 8px 20px rgba(40,25,10,.14);border-left:10px solid {RED}}}
-.gp{{font:400 50px/1 Inst}}
-.gh{{font:500 29px/1.35 Bric;color:#3C2C1E;margin-top:10px}}
-.fq{{position:absolute;left:66px;right:66px;top:300px;z-index:4}}
+.sb{{font:500 32px/1.35 Bric;color:#3C2C1E;margin-top:8px;max-width:820px}}
+.glist{{position:absolute;left:66px;right:66px;top:400px;z-index:4}}
+.gi{{background:#fffdf7;border-radius:6px;padding:30px 38px;margin-bottom:26px;box-shadow:0 8px 20px rgba(40,25,10,.14);border-left:10px solid {RED}}}
+.gp{{font:400 58px/1 Inst}}
+.gh{{font:500 32px/1.35 Bric;color:#3C2C1E;margin-top:10px}}
+.fq{{position:absolute;left:66px;right:66px;top:330px;z-index:4}}
 .fz{{font:700 40px Cav;color:{RED}}}
 .fq h2{{font:400 104px/.95 Inst;margin-top:10px}}
 .fq p{{font:500 34px Bric;color:#3C2C1E;margin-top:28px}}
-.save{{position:absolute;left:66px;top:860px;z-index:4;background:{RED};color:#fff;font:700 38px Bric;padding:18px 34px;border-radius:50px;box-shadow:0 6px 14px rgba(80,20,10,.25)}}
+.save{{position:absolute;left:66px;top:800px;z-index:4;background:{RED};color:#fff;font:700 38px Bric;padding:18px 34px;border-radius:50px;box-shadow:0 6px 14px rgba(80,20,10,.25)}}
 .save span{{font-weight:500;opacity:.9}}
-.site{{position:absolute;left:66px;top:990px;z-index:4;font:500 30px/1.4 Bric;color:#3C2C1E}} .site b{{font:700 46px Bric;color:{INK}}}
+.site{{position:absolute;left:66px;top:930px;z-index:4;font:500 30px/1.4 Bric;color:#3C2C1E}} .site b{{font:700 46px Bric;color:{INK}}}
 '''
 
 
@@ -188,74 +199,81 @@ def build(c, out):
 
 
 C = {}
+FW = P  # wiki thumbnails live in foto/
 C['salerno'] = dict(
-    cover=dict(bg=P + 'big_1636731963203-3a6b6c0da317.jpg', bgpos='50% 55%', sub='Salerno, Cava &amp; Vietri',
+    cover=dict(bg=P + 'big_1636731963203-3a6b6c0da317.jpg', bgpos='50% 55%', title='Salerno,<br><i>Cava &amp; Vietri</i>',
                pol=(V + '09-cava-vietri_barmiramare.jpg', '50% 30%', 'Bar Miramare, Vietri'),
-               hand='10 places to raise a glass, swipe', credit='Polaroid: Bar Miramare, Vietri sul Mare'),
+               hand='10 places for the 24th', credit='Polaroid: Bar Miramare, Vietri sul Mare'),
     z1=dict(num=5, name='Salerno', where='Corso Vittorio Emanuele · around the Duomo',
             img=P + 'big_1636649457294-51cd9a476e17.jpg', pos='50% 60%', hand='Swipe for Cava &amp; Vietri &#10141;',
-            venues=[('The Black Monday', '', 'theblackmondayspeakeasy'), ('Domo il Vinaino', '', 'domo_il_vinaino'),
-                    ('Mondo Aperitivi', '', 'mondo_aperitivi'), ('Isoletta', '', 'isolettabarsalerno'),
-                    ('Passo Duomo', '', 'passoduomosalerno')]),
+            venues=[('Cercopiteco', 'Largo Dogana Regia', 'barcercopiteco'), ('Dòmo il Vinaino', '', 'domo_il_vinaino'),
+                    ('Mondo Aperitivi', '', 'mondo_aperitivi'), ('Utopia Hostaria 0.65', '', 'utopia_0.65'),
+                    ('Passo Duomo', 'Piazza Alfano I', 'passoduomosalerno')]),
     z2=dict(num=9, name='Cava de’ Tirreni<br>&amp; Vietri sul Mare', where='Corso Umberto I, under the arcades',
-            img=P + 'big_1647167444783-8026946a7de1.jpg', pos='50% 50%', hand='How to do all three &#10141;',
+            img=P + 'big_1647167444783-8026946a7de1.jpg', pos='50% 50%', hand='All three in one go &#10141;',
             venues=[('Barabocchio', 'Cava', 'barabocchio'), ('In Vino Veritas', 'Cava', 'invinoveritascava_'),
                     ('Morhum', 'Cava', 'morhum'), ('Art Retrò', 'Cava', 'artretro_cava'),
                     ('Bar Miramare', 'Vietri', 'bar_miramare_vietri')]),
-    plan=dict(title='Three towns, <i>one line</i>', lead='The same railway links all three, so you can do them in one afternoon.',
-              steps=[('Early afternoon', 'Start in Cava', 'Corso Umberto I runs under the arcades of the old town, with bars all along it.'),
+    plan=dict(title='Three towns, <i>one line</i>', lead='One railway links all three, so a single afternoon and evening covers the lot.',
+              steps=[('Afternoon', 'Start in Cava', 'Corso Umberto I runs under the arcades of the old town.'),
                      ('Before sunset', 'Hop to Vietri', 'The train from Cava to Vietri sul Mare takes 4 minutes. The sun sets around 4.40pm.'),
-                     ('Evening', 'Finish in Salerno', 'Vietri to Salerno is under 10 minutes by train, then the Duomo and Corso Vittorio Emanuele.')]),
+                     ('Evening', 'Finish in Salerno', 'Vietri to Salerno is under 10 minutes by train. Get off at Duomo-Via Vernieri for the old town.')]),
     get=dict(lead='All by train, no car needed.', hand='One more swipe &#10141;',
-             items=[('Salerno', 'Direct trains from Napoli Centrale, about 40 minutes.'),
-                    ('Cava de’ Tirreni &amp; Vietri sul Mare', 'Metropolitano trains from Napoli Piazza Garibaldi stop at both on their way to Salerno.')]),
-    final=dict(zones='Salerno · Cava · Vietri', q='Where are you raising your glass this year?'),
+             items=[('Salerno', 'Direct trains from Napoli Centrale, from about 35 minutes.'),
+                    ('Cava de’ Tirreni &amp; Vietri sul Mare', 'Metropolitano trains from Napoli Piazza Garibaldi stop at both, about an hour to Cava.'),
+                    ('Getting back', 'Look up your last train back for the 24th on trenitalia.com before the first glass.')]),
+    final=dict(zones='Salerno · Cava · Vietri', q='Cava, Vietri or Salerno: where’s your glass?', sub='Tag who you’re toasting with.'),
 )
 C['caserta'] = dict(
-    cover=dict(bg=P + 'big_1767460775240-59eeeaaaf56e.jpg', bgpos='50% 40%', sub='Caserta, Aversa &amp; around',
-               pol=(P + 'big_1570598912132-0ba1dc952b7d.jpg', '50% 50%', 'Cin cin!'),
-               hand='10 places to raise a glass, swipe', credit=''),
+    cover=dict(bg=P + 'big_1767460775240-59eeeaaaf56e.jpg', bgpos='50% 40%', title='Caserta,<br><i>Aversa &amp; around</i>',
+               pol=(P + 'big_1717317948909-e899c36b32b2.jpg', '50% 50%', 'Reggia di Caserta'),
+               hand='10 places for the 24th', credit=''),
     z1=dict(num=7, name='Caserta', where='Piazza Vanvitelli · Corso Trieste',
             img=P + 'big_1767461227394-1824a94f146c.jpg', pos='50% 45%', hand='Swipe for Aversa &amp; around &#10141;',
             venues=[('Mazzini Glamour', '', 'mazziniglamour_loungebar'), ('Maktub Arabic Room', '', 'maktubarabicroom'),
-                    ('Vieux Carré', '', 'vieux_carre'), ('Monkey Wine', '', 'monkeywinecaserta'),
-                    ('Hide Speakeasy', '', 'hidespeakeasy')]),
-    z2=dict(num=8, name='Aversa · Giugliano<br>· Frattamaggiore', where='Via Seggio in Aversa',
-            img=P + 'big_1564090654281-eb1db56d15fc.jpg', pos='50% 62%', hand='How to do both &#10141;',
+                    ('Vieux Carrè', '', 'vieux_carre'), ('Monkey Wine', '', 'monkeywinecaserta'),
+                    ('Hide Speakeasy', '', 'hide.speakeasy')]),
+    z2=dict(num=8, name='Aversa, Giugliano<br>&amp; Frattamaggiore', where='Via Seggio in Aversa',
+            img=P + 'big_1564090654281-eb1db56d15fc.jpg', pos='50% 62%', hand='Aversa to Caserta in one go &#10141;',
+            pol=(FW + 'w_aversa.png', '50% 40%', 'Aversa'),
             venues=[('Macas', 'Aversa', 'macas_aversa'), ('Bonsai Cocktail Bar', 'Aversa', 'bonsai.cocktailbar'),
-                    ('Principi', 'Aversa', 'principi_aversa'), ('Makere', 'Giugliano', 'makereloungebar'),
+                    ('Principi', 'Aversa', 'principi_aversa'), ('Makerè', 'Giugliano', 'makereloungebar'),
                     ('Parentesi', 'Frattamaggiore', 'parentesiconceptbar')]),
-    plan=dict(title='Two cities, <i>one evening</i>', lead='Aversa and Caserta sit on the same railway line out of Naples.',
+    plan=dict(title='Aversa first, <i>Caserta last</i>', lead='Aversa and Caserta sit on the same railway line out of Naples.',
               steps=[('Afternoon', 'Start in Aversa', 'Begin around Via Seggio, in the old centre.'),
-                     ('Early evening', 'Train to Caserta', 'Direct trains from Aversa to Caserta take about 22 minutes.'),
-                     ('Evening', 'Piazza Vanvitelli', 'Finish around the square and Corso Trieste, where Caserta goes out.')]),
+                     ('Early evening', 'Train to Caserta', 'Direct trains from Aversa to Caserta take 20 to 30 minutes.'),
+                     ('Evening', 'Piazza Vanvitelli', 'Finish around the square and Corso Trieste.')]),
     get=dict(lead='Both are a short regional train ride away.', hand='One more swipe &#10141;',
              items=[('Aversa', 'Direct trains from Napoli Centrale, about 25 minutes.'),
-                    ('Caserta', 'Direct trains from Napoli Centrale, about 40 minutes.')]),
-    final=dict(zones='Caserta · Aversa · Giugliano · Frattamaggiore', q='Where are you raising your glass this year?'),
+                    ('Caserta', 'Direct trains from Napoli Centrale, about 45 minutes.'),
+                    ('Getting back', 'Look up your last train back for the 24th on trenitalia.com before the first glass.')]),
+    final=dict(zones='Caserta · Aversa · Giugliano · Frattamaggiore', q='Aversa first, or straight to Piazza Vanvitelli?', sub='Tag who you’re toasting with.'),
 )
 C['nola'] = dict(
-    cover=dict(bg=V + '10-avellino_sanalife.jpg', bgpos='0% 55%;background-size:118% auto', sub='Nola, Avellino &amp; around',
-               hand='10 places to raise a glass, swipe', credit='Photo: Sana Life Lounge Bar, Avellino'),
+    cover=dict(bg=V + '10-avellino_sanalife.jpg', bgpos='0% 55%;background-size:118% auto', title='Nola<br><i>&amp; Avellino</i>',
+               hand='10 places for the 24th', credit='Photo: Sana Life Lounge Bar, Avellino'),
     z1=dict(num=6, name='Nola &amp; around', where='Piazza Duomo · Corso Tommaso Vitale',
             img=P + 'big_1762883469122-c15463bbce28.jpg', pos='50% 40%', hand='Swipe for Avellino &#10141;',
+            pol=(FW + 'w_nola.png', '62% 35%', 'Nola'),
             venues=[('Don Guido Brasa &amp; Tapas', 'San Vitaliano', 'donguidoristorante'), ('Otoro', 'Nola', 'otoro_ishi_nola'),
                     ('Yuri', 'Nola, Piazza Duomo', 'yuriexperience'), ('Casa Caldarelli', 'Nola', 'casacaldarelli'),
-                    ('Hugo Hubriacheria', 'Pomigliano d’Arco', 'hugo_hubriacheria')]),
+                    ('Hugò Hubriacheria', 'Pomigliano d’Arco', 'hugo_hubriacheria')]),
     z2=dict(num=10, name='Avellino', where='Corso Vittorio Emanuele',
-            img=P + 'big_1778054629304-59cc69f2fe17.jpg', pos='50% 80%', hand='How to make a day of it &#10141;',
+            img=P + 'big_1778054629304-59cc69f2fe17.jpg', pos='50% 80%', hand='Good to know &#10141;',
+            pol=(FW + 'w_avellino_crop.png', '50% 30%', 'Avellino'),
             venues=[('Bros', '', 'bros.avellino'), ('Casa Yummi', '', 'casa.yummi'),
                     ('Il Conte e la Baronessa', '', 'ilconteelabaronessa'), ('Uanm Spritzeria', '', 'uanmspritzeria'),
                     ('Sana Life Lounge Bar', '', 'sanalife_loungebar_avellino')]),
-    plan=dict(title='Make a day <i>of it</i>', lead='Start at lunch, finish with a glass in the evening.',
+    plan=dict(title='Two trips, <i>pick one</i>', lead='Nola and Avellino are separate outings from Naples.',
               pol=(V + '06-nola_donguido.jpg', '50% 30%', 'Don Guido'),
-              steps=[('From 12:00', 'Christmas Eve brunch', 'Don Guido in San Vitaliano runs a Vigilia brunch from midday.'),
-                     ('Afternoon', 'Nola’s centre', 'Piazza Duomo and Corso Tommaso Vitale, where Nola meets before dinner.'),
-                     ('Evening', 'Avellino', 'Corso Vittorio Emanuele, the city’s main street, for the last toast.')]),
+              steps=[('From midday · Nola', 'Christmas Eve brunch', 'Don Guido in San Vitaliano runs a Christmas Eve brunch from midday.'),
+                     ('Afternoon · Nola', 'The centre', 'Piazza Duomo and Corso Tommaso Vitale.'),
+                     ('Or · Avellino', 'Corso Vittorio Emanuele', 'The city’s main street. Keep an eye on the last bus back to Naples.')]),
     get=dict(lead='One train, one bus.', hand='One more swipe &#10141;',
-             items=[('Nola, San Vitaliano, Pomigliano', 'Circumvesuviana, Napoli–Baiano line, from Porta Nolana or Piazza Garibaldi. Nola is under an hour away.'),
-                    ('Avellino', 'AIR Campania buses from the Metropark terminal at Napoli Centrale, about an hour.')]),
-    final=dict(zones='Nola · Avellino', q='Where are you raising your glass this year?'),
+             items=[('Nola, San Vitaliano, Pomigliano', 'Circumvesuviana, Baiano line. Works have changed the route out of Naples, so check the current service on eavsrl.it.'),
+                    ('Avellino', 'AIR Campania buses from the Metropark terminal at Napoli Centrale, about an hour.'),
+                    ('Getting back', 'On the 24th last year the final bus from Avellino to Naples left at 6pm. Check this year’s on aircampania.it.')]),
+    final=dict(zones='Nola · Avellino', q='Nola or Avellino: where’s your toast on the 24th?', sub='Tag who you’re toasting with.'),
 )
 
 if __name__ == '__main__':
