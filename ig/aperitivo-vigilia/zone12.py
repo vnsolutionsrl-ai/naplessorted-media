@@ -7,7 +7,7 @@ V = 'file:///home/claude/naplessorted-media/ig/aperitivo-vigilia/foto/'
 BLUE = '#1F6E8C'; GREEN = '#3E8E5A'; GOLD = '#E0A321'
 ACC = [RED, BLUE, GREEN]
 
-RUB = '<div class="rub">DOVE ESCONO I NAPOLETANI</div>'
+RUB = '<div class="rub">DOVE I LOCALS SBOCCIANO LA VIGILIA</div>'
 
 
 def pager(i, n, light=True):
@@ -33,7 +33,7 @@ def glasses(acc):
 def cover(z, n):
     return f'''<section class="pg">{PAPER}
 <div class="photo" style="background-image:url('{z['bg']}');background-position:{z['bgpos']}"></div><div class="shade"></div>{lights()}
-<div class="rub" style="top:200px">DOVE ESCONO I NAPOLETANI</div>
+<div class="rub" style="top:200px">DOVE I LOCALS SBOCCIANO LA VIGILIA</div>
 <div class="tit"><p class="eb">L’aperitivo della Vigilia</p><h1 style="font-size:{z.get('fs',112)}px">{z['name']}</h1><p class="sub">{z['sub']}</p></div>
 <div class="stamp"><b>24</b><span>DIC</span></div>
 <div class="hand">{n} locali dove brindare, scorri <span>&#10141;</span></div>{TILES}
@@ -85,7 +85,7 @@ def fsz(name):
 def vcard(v, z, i, n, k):
     acc = ACC[k % 3]
     return f'''<section class="pg">{PAPER}{lights()}
-<div class="rub" style="top:200px">DOVE ESCONO I NAPOLETANI</div>{pager(i, n, False)}
+<div class="rub" style="top:200px">DOVE I LOCALS SBOCCIANO LA VIGILIA</div>{pager(i, n, False)}
 <div class="gl">{ILL[k % 3](acc)}</div>
 <div class="cbox"><p class="eb" style="color:{acc}">{z['short']}</p><h2 style="font-size:{fsz(v['name'])}px">{v['name']}</h2>{f'<p class="vt">{v["town"]}</p>' if v.get('town') else ''}
 <div class="tag" style="background:{acc}">@{v['h']}</div>{f'<div class="vnote">{v["note"]}</div>' if v.get('note') else ''}</div>
