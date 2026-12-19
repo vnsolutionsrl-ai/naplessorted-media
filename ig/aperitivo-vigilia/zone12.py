@@ -31,7 +31,7 @@ def glasses(acc):
 
 def cover(z, n):
     return f'''<section class="pg">{PAPER}
-<div class="photo" style="background-image:url('{z['bg']}');background-position:{z['bgpos']}"></div><div class="shade"></div>{lights()}
+<div class="photo" style="background-image:url('{z['bg']}');background-position:{z['bgpos']}"></div><div class="shade"></div>{lights_soft()}
 <div class="rub" style="top:200px">DOVE I LOCALS SBOCCIANO LA VIGILIA</div>
 <div class="tit"><p class="eb">L’aperitivo della Vigilia</p><h1 style="font-size:{z.get('fs',112)}px">{z['name']}</h1><p class="sub">{z['sub']}</p></div>
 {TILES}
@@ -43,12 +43,13 @@ def vphoto(v, z, i, n):
     fit = v.get('fit', 'cover')
     bg = f"background-image:url('{img}');background-position:{pos};background-size:{fit}"
     extra = f'<div class="vnote">{v["note"]}</div>' if v.get('note') else ''
-    town = f'<span class="vt">{v["town"]}</span>' if v.get('town') else ''
+    town = ''
+    eb = v['town'] if v.get('town') else z['short']
     return f'''<section class="pg">{PAPER}
 <div class="vimg" style="{bg};{v.get('bgc','')}"></div>
 {pager(i, n)}
-<div class="vbox"><p class="eb">{z['short']}</p><h2 style="font-size:{min(100, fsz(v['name']))}px">{v['name']}</h2>
-<div class="vrow"><div class="tag">@{v['h']}</div>{town}</div>{extra}</div>
+<div class="vbox"><p class="eb">{eb}</p><h2 style="font-size:{min(100, fsz(v['name']))}px">{v['name']}</h2>
+<div class="vrow"><div class="tag">@{v['h']}</div>{extra}</div></div>
 <div class="cred">Foto: @{v['h']}</div>{TILES}
 </section>'''
 
@@ -75,6 +76,10 @@ def bottle(acc):
 ILL = [glasses, spritz, bottle]
 
 
+def lights_soft(op=1.0):
+    return f'<div style="position:absolute;inset:0;z-index:3;opacity:{op};pointer-events:none">' + lights().replace('opacity=".35"', 'opacity=".2"') + '</div>'
+
+
 def fsz(name):
     import re
     L = len(re.sub('&[a-z]+;', 'x', name))
@@ -92,13 +97,14 @@ def vcard(v, z, i, n, k):
 </section>'''
 
 
-def final(z, i, n):
-    return f'''<section class="pg">{PAPER}{lights()}
+def final(z, i, n, pol=None, sub='Tagga chi brinda con te.'):
+    pol = pol or z.get('pol', 'file:///home/claude/foto/enh3/brindisi.jpg')
+    return f'''<section class="pg">{PAPER}{lights_soft(.7)}
 {pager(i, n, False)}
-<div class="fq"><div class="fz">{z['short']}</div><h2>{z['q']}</h2><p>Tagga chi brinda con te.</p></div>
+<div class="fq"><div class="fz">{z['short']}</div><h2>{z['q']}</h2><p>{sub}</p></div>
 <div class="save">Salvalo</div>
 <div class="site">Visita il nostro sito<br><b>getnaplessorted.com</b></div>
-{TILES}
+<div class="fpol"><div class="im" style="background-image:url('{pol}')"></div></div>{TILES}
 </section>'''
 
 
@@ -118,6 +124,23 @@ CSS = BASECSS + f'''
 .cbox h2{{font:400 118px/.95 Inst;margin-top:10px}}
 .hand3{{position:absolute;left:0;right:0;bottom:118px;text-align:center;z-index:4;font:700 48px Cav;transform:rotate(-1.5deg)}}
 .save{{top:820px}} .site{{top:950px;font:600 34px/1.4 Bric}} .site b{{font:700 50px Bric}}
+'''
+
+
+CSS += f'''
+.photo,.shade{{height:750px}}
+.rub{{transform:none}}
+.tit{{top:775px}}
+.vimg{{height:1000px}}
+.vbox{{top:auto;bottom:150px}}
+.vbox .eb{{font:700 26px Bric;letter-spacing:.08em;text-transform:uppercase}}
+.vrow .vnote{{margin-top:0;font:600 28px Bric;color:{RED}}}
+.cred{{right:32px;top:884px;font:600 20px Bric;color:rgba(255,255,255,.85);background:rgba(0,0,0,.35);padding:5px 12px;border-radius:16px}}
+.fq{{top:250px}}
+.fz{{font:700 26px Bric;letter-spacing:.08em;text-transform:uppercase;color:{RED}}}
+.save{{top:640px}} .site{{top:760px}}
+.fpol{{position:absolute;left:600px;top:700px;width:380px;background:#fff;padding:16px 16px 56px;box-shadow:0 14px 30px rgba(40,25,10,.3);transform:rotate(4deg);z-index:4}}
+.fpol .im{{width:348px;height:348px;background-size:cover;background-position:50% 50%}}
 '''
 
 

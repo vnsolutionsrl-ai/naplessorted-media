@@ -83,7 +83,7 @@ html = f'''<!DOCTYPE html><html><head><meta charset="utf-8"><style>
 .photo{{position:absolute;left:0;top:0;width:1080px;height:800px;z-index:2;clip-path:{TORN};
 background:url("{P}vesuvio.jpg") 50% 62%/auto 118% no-repeat;filter:saturate(1.08) contrast(1.04)}}
 .shade{{position:absolute;left:0;top:0;width:1080px;height:800px;z-index:2;clip-path:{TORN};background:linear-gradient(rgba(20,10,5,.25),transparent 30%)}}
-.rub{{position:absolute;left:66px;top:200px;z-index:4;background:#B3261E;color:#fff;font:700 22px Bric;letter-spacing:.06em;padding:12px 22px;border-radius:40px;transform:rotate(-2deg);box-shadow:0 4px 10px rgba(0,0,0,.2)}}
+.rub{{position:absolute;left:66px;top:200px;z-index:4;background:#B3261E;color:#fff;font:700 22px Bric;letter-spacing:.06em;padding:12px 22px;border-radius:40px;box-shadow:0 4px 10px rgba(0,0,0,.2)}}
 .tit{{position:absolute;left:66px;top:792px;z-index:4;color:#24180F}}
 .tit h1{{font:400 116px/.9 Inst;letter-spacing:-.01em}}
 .tit h1 i{{color:#B3261E}}

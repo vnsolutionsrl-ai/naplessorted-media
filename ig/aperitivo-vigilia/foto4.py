@@ -3,7 +3,7 @@ import sys
 sys.path.insert(0, '/home/claude/mappa')
 import zone12 as Zm
 from zone12 import Z, CSS, cover, vphoto, final, P, V
-E = 'file:///home/claude/foto/enh/'
+E = 'file:///home/claude/foto/enh3/'
 
 # usa l'etichetta di zona del singolo locale
 _vphoto = vphoto
@@ -25,16 +25,16 @@ def pick(key, zs=None):
 
 
 C = {
-    'napoli-chiaia-vomero': dict(name='Chiaia, Posillipo<br><i>e Vomero</i>', fs=96, short='Chiaia, Posillipo e Vomero', sub='Dal lungomare alla collina',
+    'napoli-chiaia-vomero': dict(name='Chiaia, Posillipo<br><i>e Vomero</i>', fs=104, short='Chiaia, Posillipo e Vomero', sub='Dal lungomare alla collina',
                                  bg=E + 'big_1567202450477-a007e5fa7c8f.jpg', bgpos='30% 70%', q='Dove vuoi brindare il&nbsp;24?',
                                  venues=pick('chiaia', 'Chiaia e Posillipo') + pick('vomero', 'Vomero')),
     'napoli-centro-qs': dict(name='Centro storico<br><i>e Quartieri Spagnoli</i>', short='Centro storico e Quartieri Spagnoli', sub='Si brinda nel cuore di Napoli', fs=88,
                              bg=E + 'big_1652731527727-482230226cb3.jpg', bgpos='50% 60%', q='Dove vuoi brindare il&nbsp;24?',
                              venues=pick('centro', 'Centro storico') + pick('qs', 'Quartieri Spagnoli e Toledo')),
-    'nola': dict(name='Nola<br><i>e dintorni</i>', short='Nola e dintorni', sub='Il Nolano brinda forte',
+    'nola': dict(name='Nola<br><i>e dintorni</i>', fs=130, short='Nola e dintorni', sub='Il Nolano brinda forte',
                  bg=E + 'big_1762883469122-c15463bbce28.jpg', bgpos='50% 40%', q='Dove vuoi brindare il&nbsp;24?',
                  venues=pick('nola')),
-    'fuori-porta': dict(name='Fuori<br><i>porta</i>', short='Fuori porta', sub='Dal mare all’Irpinia',
+    'fuori-porta': dict(name='Fuori<br><i>porta</i>', fs=130, short='Fuori porta', sub='Dal mare all’Irpinia',
                         bg=E + 'big_1647167444783-8026946a7de1.jpg', bgpos='50% 50%', q='Dove vuoi brindare il&nbsp;24?',
                         venues=pick('pozzuoli', 'Pozzuoli e Campi Flegrei') + pick('cava', 'Vietri sul Mare') + pick('avellino', 'Avellino')),
 }
