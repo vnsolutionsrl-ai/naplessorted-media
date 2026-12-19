@@ -11,9 +11,8 @@ RUB = '<div class="rub">DOVE I LOCALS SBOCCIANO LA VIGILIA</div>'
 
 
 def pager(i, n, light=True):
-    c = '#fff' if light else '#5a4632'
-    sh = 'text-shadow:0 1px 6px rgba(0,0,0,.5);' if light else ''
-    return f'<div style="position:absolute;right:56px;top:62px;z-index:6;color:{c};{sh}font:700 24px Bric">{i}/{n}</div>'
+    bg = 'background:rgba(20,12,6,.55);color:#fff' if light else 'background:rgba(90,70,50,.12);color:#4a3828'
+    return f'<div style="position:absolute;right:50px;top:50px;z-index:6;{bg};font:700 24px Bric;padding:8px 16px;border-radius:30px">{i}/{n}</div>'
 
 
 def glasses(acc):
@@ -35,8 +34,7 @@ def cover(z, n):
 <div class="photo" style="background-image:url('{z['bg']}');background-position:{z['bgpos']}"></div><div class="shade"></div>{lights()}
 <div class="rub" style="top:200px">DOVE I LOCALS SBOCCIANO LA VIGILIA</div>
 <div class="tit"><p class="eb">L’aperitivo della Vigilia</p><h1 style="font-size:{z.get('fs',112)}px">{z['name']}</h1><p class="sub">{z['sub']}</p></div>
-<div class="stamp"><b>24</b><span>DIC</span></div>
-<div class="hand">{n} locali dove brindare, scorri <span>&#10141;</span></div>{TILES}
+{TILES}
 </section>'''
 
 
@@ -45,11 +43,12 @@ def vphoto(v, z, i, n):
     fit = v.get('fit', 'cover')
     bg = f"background-image:url('{img}');background-position:{pos};background-size:{fit}"
     extra = f'<div class="vnote">{v["note"]}</div>' if v.get('note') else ''
+    town = f'<span class="vt">{v["town"]}</span>' if v.get('town') else ''
     return f'''<section class="pg">{PAPER}
 <div class="vimg" style="{bg};{v.get('bgc','')}"></div>
-{RUB}{pager(i, n)}
-<div class="vbox"><p class="eb">{z['short']}</p><h2 style="font-size:{min(96, fsz(v['name']))}px">{v['name']}</h2>{f'<p class="vt">{v["town"]}</p>' if v.get('town') else ''}
-<div class="tag">@{v['h']}</div>{extra}</div>
+{pager(i, n)}
+<div class="vbox"><p class="eb">{z['short']}</p><h2 style="font-size:{min(100, fsz(v['name']))}px">{v['name']}</h2>
+<div class="vrow"><div class="tag">@{v['h']}</div>{town}</div>{extra}</div>
 <div class="cred">Foto: @{v['h']}</div>{TILES}
 </section>'''
 
@@ -97,23 +96,23 @@ def final(z, i, n):
     return f'''<section class="pg">{PAPER}{lights()}
 {pager(i, n, False)}
 <div class="fq"><div class="fz">{z['short']}</div><h2>{z['q']}</h2><p>Tagga chi brinda con te.</p></div>
-<div class="save">Salvalo per il 24</div>
+<div class="save">Salvalo</div>
 <div class="site">Visita il nostro sito<br><b>getnaplessorted.com</b></div>
-<div class="stamp" style="left:820px;top:1010px"><b>24</b><span>DIC</span></div>{TILES}
+{TILES}
 </section>'''
 
 
 CSS = BASECSS + f'''
 .tit .sub{{font:700 52px Cav;color:{RED};margin-top:18px;transform:rotate(-1deg)}}
-.vimg{{position:absolute;left:0;top:0;width:1080px;height:900px;z-index:2;clip-path:{torn(95, 23)};background-repeat:no-repeat;filter:saturate(1.05) contrast(1.03)}}
+.vimg{{position:absolute;left:0;top:0;width:1080px;height:980px;z-index:2;clip-path:{torn(95, 23)};background-repeat:no-repeat;filter:saturate(1.05) contrast(1.03)}}
 .vimg::after{{content:'';position:absolute;inset:0;background:linear-gradient(rgba(20,12,6,.35),transparent 22%)}}
-.vbox{{position:absolute;left:66px;right:66px;top:900px;z-index:4}}
+.vbox{{position:absolute;left:66px;right:66px;top:985px;z-index:4}} .vrow{{display:flex;align-items:center;gap:22px;margin-top:16px}} .vrow .tag{{margin-top:0}} .vrow .vt{{margin-top:0}}
 .vbox .eb,.cbox .eb{{font:700 30px Bric;color:{RED};letter-spacing:.01em}}
 .vbox h2{{font:400 96px/.95 Inst;margin-top:8px}}
 .vt{{font:600 32px Bric;color:{MUT};margin-top:12px}}
 .tag{{display:inline-block;margin-top:22px;background:{RED};color:#fff;font:700 34px Bric;padding:12px 28px;border-radius:40px;box-shadow:0 5px 12px rgba(80,20,10,.22)}}
-.vnote{{font:700 40px Cav;color:{INK};margin-top:16px}}
-.cred{{position:absolute;right:30px;top:850px;z-index:5;font:600 20px Bric;color:#fff;text-shadow:0 1px 5px rgba(0,0,0,.7)}}
+.vnote{{font:600 30px Bric;color:{RED};margin-top:14px}}
+.cred{{position:absolute;right:40px;top:880px;z-index:5;font:600 22px Bric;color:#fff;background:rgba(20,12,6,.55);padding:6px 14px;border-radius:20px}}
 .gl{{position:absolute;left:330px;top:290px;z-index:3;transform:scale(1.15);transform-origin:50% 0}}
 .cbox{{position:absolute;left:90px;right:90px;top:700px;z-index:4;text-align:center;background:#FFFDF6;border-radius:22px;padding:44px 40px 50px;box-shadow:0 16px 34px rgba(60,35,15,.18);transform:rotate(-1.2deg);outline:3px dashed rgba(179,38,30,.35);outline-offset:-16px}}
 .cbox h2{{font:400 118px/.95 Inst;margin-top:10px}}
