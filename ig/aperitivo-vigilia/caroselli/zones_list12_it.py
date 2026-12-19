@@ -17,7 +17,7 @@ Z = [
     ('ENTROTERRA', [
     ('9', 'Caserta', 'Un inizio di serata da re', 'z_1717317948909-e899c36b32b2.jpg', '45% 50%'),
     ('10', 'Aversa, Giugliano<br>e Frattamaggiore', 'La terra della mozzarella alza il calice', 'w_aversa.png', '50% 40%;background-size:150%'),
-    ('11', 'Nola e dintorni', 'La città dei Gigli e i suoi vicini', 'w_nola.png', '75% 45%;background-size:190%'),
+    ('11', 'Nola e dintorni', 'Il Nolano brinda forte', 'w_nola.png', '75% 45%;background-size:190%'),
     ('12', 'Avellino', 'L’Irpinia stappa la serata', 'w_avellino.png', '22% 38%;background-size:200%')]),
 ]
 
