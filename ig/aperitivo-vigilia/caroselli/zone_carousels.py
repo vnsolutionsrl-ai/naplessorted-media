@@ -90,7 +90,7 @@ def zone(z, i, n):
     return f'''<section class="pg">{PAPER}
 <div class="hero" style="background-image:url('{z['img']}');background-position:{z['pos']}"></div>
 {RUB}{pager(i, n)}
-{zpol(z)}<div class="zt"><div class="zn">Zone {z['num']} of 10</div><h2>{z['name']}</h2><div class="zw">{z['where']}</div></div>
+{zpol(z)}<div class="zt"><div class="zn">Christmas Eve aperitivo</div><h2>{z['name']}</h2><div class="zw">{z['where']}</div></div>
 <div class="list">{rows}</div>
 <div class="hand2">{z['hand']}</div>
 <div class="credit" style="color:{MUT}">{z.get('credit','')}</div>
