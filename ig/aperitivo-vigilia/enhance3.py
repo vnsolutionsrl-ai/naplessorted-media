@@ -20,7 +20,8 @@ def lut(img, gamma=1.0, denoise=False, sepia=False):
     return out
 CFG={'02-vomero_tassoalcolico.jpg':{'gamma':1.08},'04-quartieri-spagnoli_apiciospritz.jpg':{'sepia':True},
      '06-nola_yuriexperience.jpg':{'denoise':True},'10-avellino_sanalife.jpg':{'gamma':1.3},
-     '09-cava-vietri_barmiramare.jpg':{'gamma':0.95},'03-centro-storico_botanicalnapoli.jpg':{}}
+     '09-cava-vietri_barmiramare.jpg':{'gamma':0.95},'03-centro-storico_botanicalnapoli.jpg':{},
+     '05-salerno_suscettibilesa.jpg':{'gamma':1.65,'denoise':True},'08-aversa_luxloungebar.aversa.jpg':{'gamma':1.08}}
 import glob
 for p in glob.glob(SRC+'*.jpg'):
     f=os.path.basename(p); c=dict(CFG.get(f,{}))
@@ -32,6 +33,9 @@ for p in glob.glob(SRC+'*.jpg'):
         lab=cv2.cvtColor(img,cv2.COLOR_BGR2LAB); l,a,b=cv2.split(lab); a=cv2.add(a,np.full_like(a,6)); b=cv2.add(b,np.full_like(b,8)); img=cv2.cvtColor(cv2.merge([l,a,b]),cv2.COLOR_LAB2BGR)
     if f=='09-cava-vietri_barmiramare.jpg':
         lab=cv2.cvtColor(img,cv2.COLOR_BGR2LAB); l,a,b=cv2.split(lab); b=cv2.add(b,np.full_like(b,6)); img=cv2.cvtColor(cv2.merge([l,a,b]),cv2.COLOR_LAB2BGR)
+    if f=='07-caserta_frankbar.caserta.jpg':
+        h,w=img.shape[:2]; M=cv2.getRotationMatrix2D((w/2,h/2),-12,1.25)
+        img=cv2.warpAffine(img,M,(w,h),flags=cv2.INTER_CUBIC,borderMode=cv2.BORDER_REFLECT)[int(h*0.40):,:]
     if f=='06-nola_donguido.jpg':
         h,w=img.shape[:2]; W,H=1080,1000
         sh=int(h*W/w); bg=cv2.resize(img,(W,sh))[sh//2-H//2:sh//2+H//2]
@@ -39,7 +43,7 @@ for p in glob.glob(SRC+'*.jpg'):
         pw=int(w*H/h); bg[:,(W-pw)//2:(W-pw)//2+pw]=cv2.resize(img,(pw,H)); img=bg
     cv2.imwrite(OUT+f,lut(img,**c),[cv2.IMWRITE_JPEG_QUALITY,94])
 img=cv2.imread('/home/claude/foto/rifugio_crop.jpg'); cv2.imwrite(OUT+'rifugio_crop.jpg',lut(img,denoise=True),[cv2.IMWRITE_JPEG_QUALITY,94])
-for f in ['big_1567202450477-a007e5fa7c8f.jpg','big_1652731527727-482230226cb3.jpg','big_1762883469122-c15463bbce28.jpg','big_1647167444783-8026946a7de1.jpg','brindisi.jpg','golfo2.jpg']:
+for f in ['big_1567202450477-a007e5fa7c8f.jpg','big_1652731527727-482230226cb3.jpg','big_1762883469122-c15463bbce28.jpg','big_1647167444783-8026946a7de1.jpg','big_1767460775240-59eeeaaaf56e.jpg','brindisi.jpg','golfo2.jpg']:
     img=cv2.imread('/home/claude/foto/'+f)
     if f.startswith('big_1647'):  # Vietri: scalda il blu
         lab=cv2.cvtColor(img,cv2.COLOR_BGR2LAB); l,a,b=cv2.split(lab); b=cv2.add(b,np.full_like(b,14)); a=cv2.add(a,np.full_like(a,4)); img=cv2.cvtColor(cv2.merge([l,a,b]),cv2.COLOR_LAB2BGR)

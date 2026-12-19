@@ -230,7 +230,8 @@ Z['salerno'] = dict(name='Salerno', short='Salerno', sub='La porta della Costier
                             V_('Mondo Aperitivi', 'mondo_aperitivi'), V_('Bar Isoletta', 'isolettabarsalerno'),
                             V_('Passo Duomo', 'passoduomosalerno'), V_('Utopia Hostaria 0.65', 'utopia_0.65'),
                             V_('Bar Cercopiteco', 'barcercopiteco'), V_('Soul Cocktail Bar', 'soulsalerno'),
-                            V_('Bocconcì', 'bocconcisalerno'), V_('Drinko Piteco', 'drinkopiteco_')])
+                            V_('Bocconcì', 'bocconcisalerno'), V_('Drinko Piteco', 'drinkopiteco_'),
+                            V_('Suscettibile', 'suscettibilesa', 'Salerno', (V + '05-salerno_suscettibilesa.jpg', '62% 50%'))])
 Z['cava'] = dict(name='Cava de’ Tirreni<br><i>e Vietri</i>', short='Cava de’ Tirreni e Vietri', sub='Dai portici al mare', fs=104,
                  bg=P + 'big_1647167444783-8026946a7de1.jpg', bgpos='50% 50%', q='Cava o Vietri: dove brindi il&nbsp;24?',
                  venues=[V_('Barabocchio', 'barabocchio', 'Cava'), V_('In Vino Veritas', 'invinoveritascava_', 'Cava'),
@@ -243,7 +244,8 @@ Z['caserta'] = dict(name='Caserta', short='Caserta', sub='Un inizio di serata da
                     bg=P + 'big_1767460775240-59eeeaaaf56e.jpg', bgpos='50% 40%', q='Caserta: dove brindi il&nbsp;24?',
                     venues=[V_('Mazzini Glamour', 'mazziniglamour_loungebar'), V_('Maktub', 'maktubarabicroom'), V_('Vieux Carrè', 'vieux_carre'),
                             V_('Monkey Wine', 'monkeywinecaserta'), V_('Hide Speakeasy', 'hide.speakeasy'), V_('MiXtura', 'mixtura_caserta'),
-                            V_('Baretto99', 'baretto99'), V_('Serao', 'bar_serao_caserta'), V_('Amaro', 'amarocaserta'), V_('Tarumbò', 'tarumbobar')])
+                            V_('Baretto99', 'baretto99'), V_('Serao', 'bar_serao_caserta'), V_('Amaro', 'amarocaserta'), V_('Tarumbò', 'tarumbobar'),
+                            V_('Frank Bar', 'frankbar.caserta', 'Caserta', (V + '07-caserta_frankbar.caserta.jpg', '50% 45%'))])
 Z['aversa'] = dict(name='Aversa, Giugliano<br><i>e Frattamaggiore</i>', short='Aversa, Giugliano e Frattamaggiore',
                    sub='La terra della mozzarella alza il calice', fs=88,
                    bg=P + 'big_1564090654281-eb1db56d15fc.jpg', bgpos='50% 62%', q='Aversa, Giugliano o Fratta: dove&nbsp;brindi?',
@@ -251,7 +253,8 @@ Z['aversa'] = dict(name='Aversa, Giugliano<br><i>e Frattamaggiore</i>', short='A
                            V_('Makerè', 'makereloungebar', 'Giugliano'), V_('Terrazza Sentimento', 'terrazzasentimento.aversa', 'Aversa'),
                            V_('Bonsai Cocktail Bar', 'bonsai.cocktailbar', 'Aversa'), V_('Parentesi Concept Bar', 'parentesiconceptbar', 'Frattamaggiore'),
                            V_('Principi', 'principi_aversa', 'Aversa'), V_('Diplomatico Wine Bar', 'diplomaticowinebar', 'Frattamaggiore'),
-                           V_('Il Mantice', 'il_mantice', 'Frattamaggiore'), V_('Oro Nero', 'oroneroaversa', 'Aversa')])
+                           V_('Il Mantice', 'il_mantice', 'Frattamaggiore'), V_('Oro Nero', 'oroneroaversa', 'Aversa'),
+                           V_('LUX Lounge Bar', 'luxloungebar.aversa', 'Aversa', (V + '08-aversa_luxloungebar.aversa.jpg', '50% 48%'))])
 Z['nola'] = dict(name='Nola<br><i>e dintorni</i>', short='Nola e dintorni', sub='Il Nolano brinda forte',
                  bg=P + 'big_1762883469122-c15463bbce28.jpg', bgpos='50% 40%', q='Nolano: dove brindi il&nbsp;24?',
                  venues=[V_('Hugò Hubriacheria', 'hugo_hubriacheria', 'Pomigliano d’Arco'),

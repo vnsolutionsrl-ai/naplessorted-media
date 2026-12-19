@@ -34,9 +34,12 @@ C = {
     'nola': dict(name='Nola<br><i>e dintorni</i>', fs=130, short='Nola e dintorni', sub='Il Nolano brinda forte',
                  bg=E + 'big_1762883469122-c15463bbce28.jpg', bgpos='50% 40%', q='Dove vuoi brindare il&nbsp;24?',
                  venues=pick('nola')),
-    'fuori-porta': dict(name='Fuori<br><i>porta</i>', fs=130, short='Fuori porta', sub='Dal mare all’Irpinia',
+    'caserta-aversa-pozzuoli': dict(name='Caserta, Aversa<br><i>e Pozzuoli</i>', fs=104, short='Caserta, Aversa e Pozzuoli', sub='Dalla Reggia ai Campi Flegrei',
+                        bg=E + 'big_1767460775240-59eeeaaaf56e.jpg', bgpos='50% 40%', q='Dove vuoi brindare il&nbsp;24?',
+                        venues=pick('caserta', 'Caserta') + pick('aversa', 'Aversa') + pick('pozzuoli', 'Pozzuoli')),
+    'salerno-vietri-avellino': dict(name='Salerno, Vietri<br><i>e Avellino</i>', fs=104, short='Salerno, Vietri e Avellino', sub='Dalla Costiera all’Irpinia',
                         bg=E + 'big_1647167444783-8026946a7de1.jpg', bgpos='50% 50%', q='Dove vuoi brindare il&nbsp;24?',
-                        venues=pick('pozzuoli', 'Pozzuoli e Campi Flegrei') + pick('cava', 'Vietri sul Mare') + pick('avellino', 'Avellino')),
+                        venues=pick('salerno', 'Salerno') + pick('cava', 'Vietri sul Mare') + pick('avellino', 'Avellino')),
 }
 
 
@@ -54,9 +57,8 @@ if __name__ == '__main__':
     for k, z in C.items():
         if k == 'nola':
             z['venues'] = sorted(z['venues'], key=lambda v: (0 if v.get('town', '').startswith('Nola') else 1, v['name'].lower()))
-        elif k == 'fuori-porta':
-            rk = {'Pozzuoli e Campi Flegrei': 0, 'Vietri sul Mare': 1, 'Avellino': 2}
-            z['venues'] = sorted(z['venues'], key=lambda v: rk[v['zs']])
+        elif k in ('caserta-aversa-pozzuoli', 'salerno-vietri-avellino'):
+            pass  # ordine geografico già dato da pick()
         else:
             z['venues'] = sorted(z['venues'], key=lambda v: (v['zs'], v['name'].lower()))
         print(k, build(z, f'/home/claude/mappa/z12/{k}.html'), [v['name'] for v in z['venues']])
