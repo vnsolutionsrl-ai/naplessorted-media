@@ -5,20 +5,20 @@ RED = '#B3261E'; INK = '#24180F'; MUT = '#6B5A45'
 
 Z = [
     ('NAPLES', [
-    ('1', 'Chiaia &amp; Posillipo', 'Piazza dei Martiri · Mergellina', 'm_1567202450477-a007e5fa7c8f.jpg', '30% 70%'),
-    ('2', 'Vomero', 'Piazza Vanvitelli · Via Scarlatti', 'm_1777403810593-7063e60f5618.jpg', '50% 4%;background-size:330%'),
-    ('3', 'Centro storico', 'Piazza Bellini · Port’Alba', 'm_1652731294937-742b3487354b.jpg', '50% 55%'),
-    ('4', 'Quartieri Spagnoli<br>&amp; Toledo', 'The alleys off Via Toledo', 'm_1652731527727-482230226cb3.jpg', '50% 60%')]),
+    ('1', 'Chiaia &amp; Posillipo', 'The seafront in its best coat', 'm_1567202450477-a007e5fa7c8f.jpg', '30% 70%'),
+    ('2', 'Vomero', 'One funicular up, one more round', 'm_1777403810593-7063e60f5618.jpg', '50% 4%;background-size:330%'),
+    ('3', 'Centro storico', 'Old stones, fresh rounds', 'm_1652731294937-742b3487354b.jpg', '50% 55%'),
+    ('4', 'Quartieri Spagnoli<br>&amp; Toledo', 'Tight alleys, loud cheers', 'm_1652731527727-482230226cb3.jpg', '50% 60%')]),
     ('BY THE SEA', [
-    ('5', 'Pozzuoli &amp; Campi Flegrei', 'The seafront · Lucrino · Bacoli', 'm_1743590296528-fea382f29f2f.jpg', '60% 55%'),
-    ('6', 'Sorrento', 'Piazza Tasso · Corso Italia', 'm_1601385640761-f4977dee62f0.jpg', '30% 60%'),
-    ('7', 'Salerno', 'Corso Vittorio Emanuele · Duomo', 'z_1636649457294-51cd9a476e17.jpg', '35% 60%'),
-    ('8', 'Cava de’ Tirreni &amp; Vietri', 'Corso Umberto I, under the arcades', 'm_1647167444783-8026946a7de1.jpg', '50% 50%')]),
+    ('5', 'Pozzuoli &amp; Campi Flegrei', 'Fiery fields, chilled glasses', 'm_1743590296528-fea382f29f2f.jpg', '60% 55%'),
+    ('6', 'Sorrento', 'Limoncello can wait till dinner', 'm_1601385640761-f4977dee62f0.jpg', '30% 60%'),
+    ('7', 'Salerno', 'Gateway to the coast, glass in hand', 'z_1636649457294-51cd9a476e17.jpg', '35% 60%'),
+    ('8', 'Cava de’ Tirreni &amp; Vietri', 'Arcades, ceramics and a sunset', 'm_1647167444783-8026946a7de1.jpg', '50% 50%')]),
     ('INLAND', [
-    ('9', 'Caserta', 'Piazza Vanvitelli · Corso Trieste', 'z_1717317948909-e899c36b32b2.jpg', '45% 50%'),
-    ('10', 'Aversa, Giugliano<br>&amp; Frattamaggiore', 'Via Seggio in Aversa', 'w_aversa.png', '50% 40%;background-size:150%'),
-    ('11', 'Nola &amp; around', 'Nola · San Vitaliano<br>Sant’Anastasia &amp; beyond', 'w_nola.png', '75% 45%;background-size:190%'),
-    ('12', 'Avellino', 'Corso Vittorio Emanuele', 'w_avellino.png', '22% 38%;background-size:200%')]),
+    ('9', 'Caserta', 'A royal start to the evening', 'z_1717317948909-e899c36b32b2.jpg', '45% 50%'),
+    ('10', 'Aversa, Giugliano<br>&amp; Frattamaggiore', 'Mozzarella country raises a glass', 'w_aversa.png', '50% 40%;background-size:150%'),
+    ('11', 'Nola &amp; around', 'Gigli town and its neighbours', 'w_nola.png', '75% 45%;background-size:190%'),
+    ('12', 'Avellino', 'Irpinia uncorks the evening', 'w_avellino.png', '22% 38%;background-size:200%')]),
 ]
 
 
