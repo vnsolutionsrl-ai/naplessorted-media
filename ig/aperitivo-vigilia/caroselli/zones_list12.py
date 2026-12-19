@@ -17,7 +17,7 @@ Z = [
     ('INLAND', [
     ('9', 'Caserta', 'Piazza Vanvitelli · Corso Trieste', 'z_1717317948909-e899c36b32b2.jpg', '45% 50%'),
     ('10', 'Aversa, Giugliano<br>&amp; Frattamaggiore', 'Via Seggio in Aversa', 'w_aversa.png', '50% 40%;background-size:150%'),
-    ('11', 'Nola &amp; around', 'Nola · San Vitaliano · Sant’Anastasia &amp; beyond', 'w_nola.png', '75% 45%;background-size:190%'),
+    ('11', 'Nola &amp; around', 'Nola · San Vitaliano<br>Sant’Anastasia &amp; beyond', 'w_nola.png', '75% 45%;background-size:190%'),
     ('12', 'Avellino', 'Corso Vittorio Emanuele', 'w_avellino.png', '22% 38%;background-size:200%')]),
 ]
 
