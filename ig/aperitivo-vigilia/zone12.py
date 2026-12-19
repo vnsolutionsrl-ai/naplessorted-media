@@ -217,7 +217,7 @@ Z['pozzuoli'] = dict(name='Pozzuoli<br><i>e Campi Flegrei</i>', short='Pozzuoli 
                      venues=[V_('Maison Toledo', 'maisontoledopozzuoli', 'Pozzuoli'), V_('Cantieri Flegrei', 'cantieriflegreipozzuoli', 'Pozzuoli'),
                              V_('La Barreria', 'labarreriabar', 'Pozzuoli'), V_('Vagalume', 'vagalumenapoli'),
                              V_('Cycas', 'cycascafe', 'Bacoli'), V_('Mar Limone', 'mar_limone'), V_('Terrazza Ventidue', 'terrazzaventidue'),
-                             V_('The Sign', 'thesign_pozzuoli', 'Pozzuoli'), V_('Spinoff', 'spinoffpozzuoli', 'Lucrino'),
+                             V_('The Sign', 'thesign_pozzuoli', 'Pozzuoli'), V_('Spinoff', 'spinoffpozzuoli', 'Lucrino', (V + '05-pozzuoli_spinoffpozzuoli.jpg', '50% 55%')),
                              V_('UMD', 'umd.bar', 'Pozzuoli', (V + '05-pozzuoli_umd.bar.jpg', '50% 35%'))])
 Z['sorrento'] = dict(name='Sorrento', short='Sorrento', sub='Una chicca per festeggiare', fs=130,
                      bg=P + 'big_1601385640761-f4977dee62f0.jpg', bgpos='30% 60%', q='Sorrento: dove brindi il&nbsp;24?',

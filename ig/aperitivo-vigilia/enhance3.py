@@ -36,6 +36,8 @@ for p in glob.glob(SRC+'*.jpg'):
     if f=='07-caserta_frankbar.caserta.jpg':
         h,w=img.shape[:2]; M=cv2.getRotationMatrix2D((w/2,h/2),-12,1.25)
         img=cv2.warpAffine(img,M,(w,h),flags=cv2.INTER_CUBIC,borderMode=cv2.BORDER_REFLECT)[int(h*0.40):,:]
+    if f=='05-pozzuoli_spinoffpozzuoli.jpg':
+        img=img[:1235,:1120]  # toglie la scritta in basso
     if f=='06-nola_donguido.jpg':
         h,w=img.shape[:2]; W,H=1080,1000
         sh=int(h*W/w); bg=cv2.resize(img,(W,sh))[sh//2-H//2:sh//2+H//2]
