@@ -13,7 +13,7 @@ Z = [
     ('5', 'Pozzuoli e Campi Flegrei', 'Non si ferma mai', 'm_1743590296528-fea382f29f2f.jpg', '60% 55%'),
     ('6', 'Sorrento', 'Una chicca per festeggiare', 'm_1601385640761-f4977dee62f0.jpg', '30% 60%'),
     ('7', 'Salerno', 'La porta della Costiera', 'z_1636649457294-51cd9a476e17.jpg', '35% 60%'),
-    ('8', 'Cava de’ Tirreni e Vietri', 'Portici, ceramiche e tramonto', 'm_1647167444783-8026946a7de1.jpg', '50% 50%')]),
+    ('8', 'Cava de’ Tirreni e Vietri', 'Dai portici al mare', 'm_1647167444783-8026946a7de1.jpg', '50% 50%')]),
     ('ENTROTERRA', [
     ('9', 'Caserta', 'Un inizio di serata da re', 'z_1717317948909-e899c36b32b2.jpg', '45% 50%'),
     ('10', 'Aversa, Giugliano<br>e Frattamaggiore', 'La terra della mozzarella alza il calice', 'w_aversa.png', '50% 40%;background-size:150%'),
