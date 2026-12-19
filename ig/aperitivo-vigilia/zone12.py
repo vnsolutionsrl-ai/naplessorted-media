@@ -196,7 +196,7 @@ Z['pozzuoli'] = dict(name='Pozzuoli<br><i>e Campi Flegrei</i>', short='Pozzuoli 
                              V_('La Barreria', 'labarreriabar', 'Pozzuoli'), V_('Vagalume', 'vagalumenapoli'),
                              V_('Cycas', 'cycascafe', 'Bacoli'), V_('Mar Limone', 'mar_limone'), V_('Terrazza Ventidue', 'terrazzaventidue'),
                              V_('The Sign', 'thesign_pozzuoli', 'Pozzuoli'), V_('Spinoff', 'spinoffpozzuoli', 'Lucrino'),
-                             V_('UMD', 'umd.bar', 'Pozzuoli')])
+                             V_('UMD', 'umd.bar', 'Pozzuoli', (V + '05-pozzuoli_umd.bar.jpg', '50% 35%'))])
 Z['sorrento'] = dict(name='Sorrento', short='Sorrento', sub='Una chicca per festeggiare', fs=130,
                      bg=P + 'big_1601385640761-f4977dee62f0.jpg', bgpos='30% 60%', q='Sorrento: dove brindi il&nbsp;24?',
                      venues=[V_('Shot Bar', 'shot_bar_sorrento'), V_('SHUB', 'shubsorrento'), V_('Bar Syrenuse', 'barsyrenuse', 'Piazza Tasso'),
@@ -234,11 +234,11 @@ Z['nola'] = dict(name='Nola<br><i>e dintorni</i>', short='Nola e dintorni', sub=
                  bg=P + 'big_1762883469122-c15463bbce28.jpg', bgpos='50% 40%', q='Nolano: dove brindi il&nbsp;24?',
                  venues=[V_('Hugò Hubriacheria', 'hugo_hubriacheria', 'Pomigliano d’Arco'),
                          V_('Don Guido', 'donguidoristorante', 'San Vitaliano', (V + '06-nola_donguido.jpg', '50% 50%'), fit='contain', bgc='background-color:#14110d', note='Brunch della Vigilia dalle 12'),
-                         V_('Otoro Ishi', 'otoro_ishi_nola', 'Nola'), V_('Casa Caldarelli', 'casacaldarelli', 'Nola'),
+                         V_('Otoro Ishi', 'otoro_ishi_nola', 'Nola', (V + '06-nola_otoro_ishi_nola.jpg', '50% 30%'), note='Il 24 brunch della Vigilia'), V_('Casa Caldarelli', 'casacaldarelli', 'Nola'),
                          V_('Azalè', 'azale.socialbistrot', 'Pomigliano d’Arco'),
                          V_('La Botteria', 'labotterianola', 'Nola', (V + '06-nola_labotterianola.jpg', '50% 45%')),
                          V_('Ritorno al Bar', 'ritorno_albar', 'Acerra'), V_('Mabirò', 'mabiro_pomigliano', 'Pomigliano d’Arco'),
-                         V_('B-Club', 'bclubnola', 'Nola'),
+                         V_('B-Club', 'bclubnola', 'Nola'), V_('Kadavé', 'kadaveofficial', 'Sant’Anastasia', (V + '06-nola_kadaveofficial.jpg', '50% 62%')),
                          V_('Yuri', 'yuriexperience', 'Nola, piazza Duomo', (V + '06-nola_yuriexperience.jpg', '50% 45%'))])
 Z['avellino'] = dict(name='Avellino', short='Avellino', sub='L’Irpinia stappa la serata', fs=130,
                      bg=P + 'big_1778054629304-59cc69f2fe17.jpg', bgpos='50% 80%', q='Avellino: dove brindi il&nbsp;24?',
