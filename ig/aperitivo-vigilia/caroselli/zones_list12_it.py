@@ -6,13 +6,13 @@ RED = '#B3261E'; INK = '#24180F'; MUT = '#6B5A45'
 Z = [
     ('NAPOLI', [
     ('1', 'Chiaia e Posillipo', 'Il lungomare con l’abito della festa', 'm_1567202450477-a007e5fa7c8f.jpg', '30% 70%'),
-    ('2', 'Vomero', 'Su in funicolare, giù un altro calice', 'm_1777403810593-7063e60f5618.jpg', '50% 4%;background-size:330%'),
-    ('3', 'Centro storico', 'Pietre antiche, brindisi nuovi', 'm_1652731294937-742b3487354b.jpg', '50% 55%'),
-    ('4', 'Quartieri Spagnoli<br>e Toledo', 'Vicoli stretti, brindisi a voce alta', 'm_1652731527727-482230226cb3.jpg', '50% 60%')]),
+    ('2', 'Vomero', 'Un brindisi di qualità', 'm_1777403810593-7063e60f5618.jpg', '50% 4%;background-size:330%'),
+    ('3', 'Centro storico', 'L’aperitivo autentico', 'm_1652731294937-742b3487354b.jpg', '50% 55%'),
+    ('4', 'Quartieri Spagnoli<br>e Toledo', 'Si brinda nel cuore di Napoli', 'm_1652731527727-482230226cb3.jpg', '50% 60%')]),
     ('SUL MARE', [
-    ('5', 'Pozzuoli e Campi Flegrei', 'Campi ardenti, bicchieri ghiacciati', 'm_1743590296528-fea382f29f2f.jpg', '60% 55%'),
-    ('6', 'Sorrento', 'Il limoncello aspetta la cena', 'm_1601385640761-f4977dee62f0.jpg', '30% 60%'),
-    ('7', 'Salerno', 'La porta della Costiera, calice in mano', 'z_1636649457294-51cd9a476e17.jpg', '35% 60%'),
+    ('5', 'Pozzuoli e Campi Flegrei', 'Non si ferma mai', 'm_1743590296528-fea382f29f2f.jpg', '60% 55%'),
+    ('6', 'Sorrento', 'Una chicca per festeggiare', 'm_1601385640761-f4977dee62f0.jpg', '30% 60%'),
+    ('7', 'Salerno', 'La porta della Costiera', 'z_1636649457294-51cd9a476e17.jpg', '35% 60%'),
     ('8', 'Cava de’ Tirreni e Vietri', 'Portici, ceramiche e tramonto', 'm_1647167444783-8026946a7de1.jpg', '50% 50%')]),
     ('ENTROTERRA', [
     ('9', 'Caserta', 'Un inizio di serata da re', 'z_1717317948909-e899c36b32b2.jpg', '45% 50%'),
