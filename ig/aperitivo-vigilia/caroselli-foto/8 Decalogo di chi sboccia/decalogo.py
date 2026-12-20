@@ -4,21 +4,19 @@ sys.path.insert(0, '/home/claude/mappa')
 from zone_carousels import PAPER, TILES, lights, CSS as BASECSS, RED, INK, MUT
 
 GREEN = '#3E8E5A'; BLUE = '#1F6E8C'
-RUB = '<div class="rub">LE LEGGI DEL NAPOLETANO</div>'
+RUB = '<div class="rub">DOVE I LOCALS SBOCCIANO LA VIGILIA</div>'
 
 ARTS = [
-    ('Il 24 si mangia pesce, il 25 carne.', 'L’ha deciso la bisnonna e vale per sempre.'),
-    ('La notte del 23 si va a Porta Nolana.', 'Guida la spedizione lo zio esperto di pesce.'),
-    ('A pranzo pizza fritta.', 'Serve a stare leggeri per la sera.'),
-    ('Il capitone porta fortuna.', 'Il suo odore in cucina resta fino all’Epifania.'),
-    ('L’insalata di rinforzo va in tavola il 24.', 'E resta lì, intatta, fino a Capodanno.'),
-    ('Per la nonna sei sciupato.', 'Anche dopo il terzo piatto.'),
-    ('Al cenone siede un parente di quarto grado.', 'Tu ricordi la faccia, lui ricorda il tuo nome.'),
-    ('«Quando ti sposi?»', 'Va chiesto almeno sei volte, prima del dolce.'),
-    ('A tombola si segna con fagioli e bucce di mandarino.', 'Chi tiene il panariello commenta ogni numero.'),
-    ('Il 48 è ’o muorto che parla.', 'Ogni anno qualcuno dice 47 e parte la discussione.'),
-    ('Il Bambinello entra nel presepe a mezzanotte.', 'Lo porta il più piccolo di casa.'),
-    ('Prima del cenone si brinda in strada.', 'L’amico astemio riporta tutti a casa.'),
+    ('Il gruppo «Aperitivo 24» si sveglia ogni anno il 23.', 'In quaranta dicono «ci sto». Se ne presentano sei.'),
+    ('«Oggi mi tengo leggero» dura fino alla prima friggitoria.', 'Il cenone è alle nove. La frittatina è adesso.'),
+    ('Alle cinque si brinda, alle otto si è a tavola.', 'Le otto di mammà sono le sette e cinquantacinque.'),
+    ('Ti vesti per il cenone, ma ti vede mezza città.', 'La zia vedrà un vestito già passato per Chiaia.'),
+    ('Al bancone non arrivi: il bicchiere viaggia sopra le teste.', 'Arriva mezzo pieno. L’altra metà ha fatto gli auguri.'),
+    ('Fai gli auguri a gente vista l’ultima volta al liceo.', '«Stai sempre uguale!» Nessuno dei due ricorda il nome.'),
+    ('C’è sempre l’amico col regalino. Tu non l’hai preso.', 'Gli offri il giro e dici che il pacco arriva.'),
+    ('Da casa arriva la chiamata: manca una cosa.', 'Il limone. Sempre il limone. E il fruttivendolo ha chiuso.'),
+    ('L’amico astemio guida, e decide lui quando si va.', 'Alle sette e mezza accende la macchina senza dire niente.'),
+    ('Il 24 è la prova generale del 31.', 'Stessi amici, stessa piazza, stesso brindisi.'),
 ]
 ACC = [RED, BLUE, GREEN]
 N = 2 + len(ARTS) // 2
@@ -36,10 +34,10 @@ def pager(i):
 def cover():
     return f'''<section class="pg">{PAPER}{lights()}
 {RUB}
-<div class="ctit"><p class="eb">Codice della Vigilia di Natale</p>
-<h1>Le leggi<br><i>del napoletano</i></h1>
-<p class="csub">articolo per articolo</p></div>
-<div class="seal"><span>ART.</span><b>1–12</b></div>
+<div class="ctit"><p class="eb">Aperitivo del 24 dicembre</p>
+<h1>Il decalogo<br><i>di chi sboccia</i></h1>
+<p class="csub">la Vigilia, articolo per articolo</p></div>
+<div class="seal"><span>ART.</span><b>1–10</b></div>
 {TILES}</section>'''
 
 
@@ -59,7 +57,7 @@ def law(i, k):
 def final():
     return f'''<section class="pg">{PAPER}{lights()}
 {RUB}{pager(N)}
-<div class="fq"><p class="eb">Art. 13</p><h2>Quale legge<br><i>aggiungi tu?</i></h2><p class="fs">Scrivila nei commenti e tagga chi la rispetta ogni anno.</p></div>
+<div class="fq"><p class="eb">Art. 11</p><h2>Quale legge<br><i>aggiungi tu?</i></h2><p class="fs">E tu dove vuoi brindare ilScrivila nei commenti e tagga l’amico astemio.nbsp;24? Scrivilo nei commenti e tagga l’amico astemio.</p></div>
 <div class="save">Salvalo</div>
 <div class="site">Visita il nostro sito<br><b>getnaplessorted.com</b></div>
 {TILES}</section>'''
@@ -77,7 +75,7 @@ CSS = BASECSS + f'''
 .cards{{position:absolute;left:64px;right:64px;top:280px;bottom:150px;z-index:4;display:flex;flex-direction:column;justify-content:center;gap:54px}}
 .card{{background:#FFFDF6;border-radius:24px;padding:48px 52px 54px;box-shadow:0 16px 34px rgba(60,35,15,.16);outline:3px dashed rgba(107,90,69,.28);outline-offset:-14px}}
 .art{{font:italic 400 70px/1 Inst}}
-.card h2{{font:400 80px/1.02 Inst;color:{INK};margin-top:16px}}
+.card h2{{font:400 74px/1.03 Inst;color:{INK};margin-top:16px}}
 .card p{{font:600 44px/1.28 Bric;color:#4a3828;margin-top:20px}}
 .fq{{position:absolute;left:66px;right:66px;top:300px;z-index:4}}
 .fq .eb{{font:italic 400 64px Inst;color:{RED}}}
@@ -92,11 +90,11 @@ if __name__ == '__main__':
     open('/home/claude/mappa/leggi.html', 'w').write(f'<!DOCTYPE html><html><head><meta charset="utf-8"><style>{CSS}</style></head><body>{body}</body></html>')
     from playwright.sync_api import sync_playwright
     import os
-    os.makedirs('/home/claude/mappa/leggi', exist_ok=True)
+    os.makedirs('/home/claude/mappa/decalogo', exist_ok=True)
     with sync_playwright() as p:
         b = p.chromium.launch(executable_path='/usr/bin/google-chrome'); pg = b.new_page(viewport={'width': 1080, 'height': 1350})
         pg.goto('file:///home/claude/mappa/leggi.html'); pg.wait_for_timeout(1500)
         for i, s in enumerate(pg.query_selector_all('section.pg')):
-            s.screenshot(path=f'/home/claude/mappa/leggi/slide {i + 1:02d}.jpg', type='jpeg', quality=92)
+            s.screenshot(path=f'/home/claude/mappa/decalogo/slide {i + 1:02d}.jpg', type='jpeg', quality=92)
         b.close()
     print('ok', N)
