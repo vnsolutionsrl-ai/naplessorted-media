@@ -26,8 +26,9 @@ def pick(key, zs=None):
 
 Q = 'Dove vuoi brindare il&nbsp;24?'
 C = {
-    '1-chiaia-posillipo': dict(name='Chiaia<br><i>e Posillipo</i>', fs=130, short='Chiaia e Posillipo', sub='Il lungomare con l’abito della festa',
-                               bg=E + 'big_1567202450477-a007e5fa7c8f.jpg', bgpos='30% 70%', q=Q, venues=pick('chiaia', 'Chiaia e Posillipo')),
+    '1-chiaia-posillipo-pozzuoli': dict(name='Chiaia, Posillipo<br><i>e Pozzuoli</i>', fs=104, short='Chiaia, Posillipo e Pozzuoli', sub='Dal lungomare ai Campi Flegrei',
+                               bg=E + 'big_1567202450477-a007e5fa7c8f.jpg', bgpos='30% 70%', q=Q,
+                               venues=pick('chiaia', 'Chiaia e Posillipo') + pick('pozzuoli', 'Pozzuoli')),
     '2-vomero': dict(name='Vomero', fs=150, short='Vomero', sub='Un brindisi di qualità',
                      bg=E + 'big_vomero_elmo.jpg', bgpos='50% 100%', q=Q, venues=pick('vomero', 'Vomero')),
     '3-centro-storico': dict(name='Centro<br><i>storico</i>', fs=130, short='Centro storico', sub='L’aperitivo autentico',
@@ -38,9 +39,7 @@ C = {
                    bg=E + 'big_1762883469122-c15463bbce28.jpg', bgpos='50% 40%', q=Q, venues=pick('nola')),
     '6-caserta-aversa': dict(name='Caserta<br><i>e Aversa</i>', fs=130, short='Caserta e Aversa', sub='Dalla Reggia alla terra della mozzarella',
                              bg=E + 'big_1767460775240-59eeeaaaf56e.jpg', bgpos='50% 40%', q=Q, venues=pick('caserta', 'Caserta') + pick('aversa', 'Aversa')),
-    '7-pozzuoli': dict(name='Pozzuoli<br><i>e Campi Flegrei</i>', fs=104, short='Pozzuoli e Campi Flegrei', sub='Non si ferma mai',
-                       bg=E + 'big_1743590296528-fea382f29f2f.jpg', bgpos='60% 55%', q=Q, venues=pick('pozzuoli', 'Pozzuoli')),
-    '8-salerno-vietri-avellino': dict(name='Salerno, Vietri<br><i>e Avellino</i>', fs=104, short='Salerno, Vietri e Avellino', sub='Dalla Costiera all’Irpinia',
+    '7-salerno-vietri-avellino': dict(name='Salerno, Vietri<br><i>e Avellino</i>', fs=104, short='Salerno, Vietri e Avellino', sub='Dalla Costiera all’Irpinia',
                                       bg=E + 'big_1647167444783-8026946a7de1.jpg', bgpos='50% 50%', q=Q,
                                       venues=pick('salerno', 'Salerno') + pick('cava', 'Vietri sul Mare') + pick('avellino', 'Avellino')),
 }
@@ -60,7 +59,7 @@ if __name__ == '__main__':
     for k, z in C.items():
         if k == '5-nola':
             z['venues'] = sorted(z['venues'], key=lambda v: (0 if v.get('town', '').startswith('Nola') else 1, v['name'].lower()))
-        elif k in ('6-caserta-aversa', '8-salerno-vietri-avellino'):
+        elif k in ('1-chiaia-posillipo-pozzuoli', '6-caserta-aversa', '7-salerno-vietri-avellino'):
             pass  # ordine geografico già dato da pick()
         else:
             z['venues'] = sorted(z['venues'], key=lambda v: (v['zs'], v['name'].lower()))
