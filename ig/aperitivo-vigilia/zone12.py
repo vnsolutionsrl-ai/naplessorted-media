@@ -189,7 +189,7 @@ Z['chiaia'] = dict(name='Chiaia<br><i>e Posillipo</i>', short='Chiaia e Posillip
 Z['vomero'] = dict(name='Vomero', short='Vomero', sub='Un brindisi di qualità', fs=130,
                    bg=P + 'big_1777403810593-7063e60f5618.jpg', bgpos='50% 50%', q='Vomero: dove brindi il&nbsp;24?',
                    venues=[V_('Archivio Storico', 'archivio_storico_napoli'), V_('Riot Concept Store', 'riotconceptstore'),
-                           V_('Swig Bar', 'swig.bar'), V_('Vineria Bandita', 'vineriabandita'), V_('Fonoteca', 'fonoteca_napoli'),
+                           V_('Swig Bar', 'swig.bar', '', (V + '02-vomero_swig.bar.jpg', '50% 55%')), V_('Vineria Bandita', 'vineriabandita'), V_('Fonoteca', 'fonoteca_napoli'),
                            V_('Tasso Alcolico', 'tassoalcolico_official', '', (V + '02-vomero_tassoalcolico.jpg', '50% 50%')),
                            V_('Eleven Cocktail Bar', 'elevencocktailbar_napoli', '', (V + '02-vomero_elevencocktailbar.jpg', '50% 50%')),
                            V_('Riverso Bistrot', 'riversobistrot', '', (V + '02-vomero_riversobistrot.jpg', '50% 45%')),
