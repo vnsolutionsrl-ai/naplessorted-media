@@ -51,7 +51,7 @@ for p in glob.glob(SRC+'*.jpg'):
         pw=int(w*H/h); bg[:,(W-pw)//2:(W-pw)//2+pw]=cv2.resize(img,(pw,H)); img=bg
     cv2.imwrite(OUT+f,lut(img,**c),[cv2.IMWRITE_JPEG_QUALITY,94])
 img=cv2.imread('/home/claude/foto/rifugio_crop.jpg'); cv2.imwrite(OUT+'rifugio_crop.jpg',lut(img,denoise=True),[cv2.IMWRITE_JPEG_QUALITY,94])
-for f in ['big_1567202450477-a007e5fa7c8f.jpg','big_1652731527727-482230226cb3.jpg','big_1762883469122-c15463bbce28.jpg','big_1647167444783-8026946a7de1.jpg','big_1767460775240-59eeeaaaf56e.jpg','brindisi.jpg','golfo2.jpg']:
+for f in ['big_1567202450477-a007e5fa7c8f.jpg','big_1652731527727-482230226cb3.jpg','big_1762883469122-c15463bbce28.jpg','big_1647167444783-8026946a7de1.jpg','big_1767460775240-59eeeaaaf56e.jpg','big_vomero_elmo.jpg','big_1652731294937-742b3487354b.jpg','big_1743590296528-fea382f29f2f.jpg','brindisi.jpg','golfo2.jpg']:
     img=cv2.imread('/home/claude/foto/'+f)
     if f.startswith('big_1647'):  # Vietri: scalda il blu
         lab=cv2.cvtColor(img,cv2.COLOR_BGR2LAB); l,a,b=cv2.split(lab); b=cv2.add(b,np.full_like(b,14)); a=cv2.add(a,np.full_like(a,4)); img=cv2.cvtColor(cv2.merge([l,a,b]),cv2.COLOR_LAB2BGR)

@@ -24,22 +24,25 @@ def pick(key, zs=None):
     return out
 
 
+Q = 'Dove vuoi brindare il&nbsp;24?'
 C = {
-    'napoli-chiaia-vomero': dict(name='Chiaia, Posillipo<br><i>e Vomero</i>', fs=104, short='Chiaia, Posillipo e Vomero', sub='Dal lungomare alla collina',
-                                 bg=E + 'big_1567202450477-a007e5fa7c8f.jpg', bgpos='30% 70%', q='Dove vuoi brindare il&nbsp;24?',
-                                 venues=pick('chiaia', 'Chiaia e Posillipo') + pick('vomero', 'Vomero')),
-    'napoli-centro-qs': dict(name='Centro storico<br><i>e Quartieri Spagnoli</i>', short='Centro storico e Quartieri Spagnoli', sub='Si brinda nel cuore di Napoli', fs=88,
-                             bg=E + 'big_1652731527727-482230226cb3.jpg', bgpos='50% 60%', q='Dove vuoi brindare il&nbsp;24?',
-                             venues=pick('centro', 'Centro storico') + pick('qs', 'Quartieri Spagnoli e Toledo')),
-    'nola': dict(name='Nola<br><i>e dintorni</i>', fs=130, short='Nola e dintorni', sub='Il Nolano brinda forte',
-                 bg=E + 'big_1762883469122-c15463bbce28.jpg', bgpos='50% 40%', q='Dove vuoi brindare il&nbsp;24?',
-                 venues=pick('nola')),
-    'caserta-aversa-pozzuoli': dict(name='Caserta, Aversa<br><i>e Pozzuoli</i>', fs=104, short='Caserta, Aversa e Pozzuoli', sub='Dalla Reggia ai Campi Flegrei',
-                        bg=E + 'big_1767460775240-59eeeaaaf56e.jpg', bgpos='50% 40%', q='Dove vuoi brindare il&nbsp;24?',
-                        venues=pick('caserta', 'Caserta') + pick('aversa', 'Aversa') + pick('pozzuoli', 'Pozzuoli')),
-    'salerno-vietri-avellino': dict(name='Salerno, Vietri<br><i>e Avellino</i>', fs=104, short='Salerno, Vietri e Avellino', sub='Dalla Costiera all’Irpinia',
-                        bg=E + 'big_1647167444783-8026946a7de1.jpg', bgpos='50% 50%', q='Dove vuoi brindare il&nbsp;24?',
-                        venues=pick('salerno', 'Salerno') + pick('cava', 'Vietri sul Mare') + pick('avellino', 'Avellino')),
+    '1-chiaia-posillipo': dict(name='Chiaia<br><i>e Posillipo</i>', fs=130, short='Chiaia e Posillipo', sub='Il lungomare con l’abito della festa',
+                               bg=E + 'big_1567202450477-a007e5fa7c8f.jpg', bgpos='30% 70%', q=Q, venues=pick('chiaia', 'Chiaia e Posillipo')),
+    '2-vomero': dict(name='Vomero', fs=150, short='Vomero', sub='Un brindisi di qualità',
+                     bg=E + 'big_vomero_elmo.jpg', bgpos='50% 100%', q=Q, venues=pick('vomero', 'Vomero')),
+    '3-centro-storico': dict(name='Centro<br><i>storico</i>', fs=130, short='Centro storico', sub='L’aperitivo autentico',
+                             bg=E + 'big_1652731294937-742b3487354b.jpg', bgpos='50% 55%', q=Q, venues=pick('centro', 'Centro storico')),
+    '4-quartieri-spagnoli': dict(name='Quartieri Spagnoli<br><i>e Toledo</i>', fs=96, short='Quartieri Spagnoli e Toledo', sub='Si brinda nel cuore di Napoli',
+                                 bg=E + 'big_1652731527727-482230226cb3.jpg', bgpos='50% 60%', q=Q, venues=pick('qs', 'Quartieri Spagnoli e Toledo')),
+    '5-nola': dict(name='Nola<br><i>e dintorni</i>', fs=130, short='Nola e dintorni', sub='Il Nolano brinda forte',
+                   bg=E + 'big_1762883469122-c15463bbce28.jpg', bgpos='50% 40%', q=Q, venues=pick('nola')),
+    '6-caserta-aversa': dict(name='Caserta<br><i>e Aversa</i>', fs=130, short='Caserta e Aversa', sub='Dalla Reggia alla terra della mozzarella',
+                             bg=E + 'big_1767460775240-59eeeaaaf56e.jpg', bgpos='50% 40%', q=Q, venues=pick('caserta', 'Caserta') + pick('aversa', 'Aversa')),
+    '7-pozzuoli': dict(name='Pozzuoli<br><i>e Campi Flegrei</i>', fs=104, short='Pozzuoli e Campi Flegrei', sub='Non si ferma mai',
+                       bg=E + 'big_1743590296528-fea382f29f2f.jpg', bgpos='60% 55%', q=Q, venues=pick('pozzuoli', 'Pozzuoli')),
+    '8-salerno-vietri-avellino': dict(name='Salerno, Vietri<br><i>e Avellino</i>', fs=104, short='Salerno, Vietri e Avellino', sub='Dalla Costiera all’Irpinia',
+                                      bg=E + 'big_1647167444783-8026946a7de1.jpg', bgpos='50% 50%', q=Q,
+                                      venues=pick('salerno', 'Salerno') + pick('cava', 'Vietri sul Mare') + pick('avellino', 'Avellino')),
 }
 
 
@@ -55,10 +58,10 @@ def build(z, out):
 
 if __name__ == '__main__':
     for k, z in C.items():
-        if k == 'nola':
+        if k == '5-nola':
             z['venues'] = sorted(z['venues'], key=lambda v: (0 if v.get('town', '').startswith('Nola') else 1, v['name'].lower()))
-        elif k in ('caserta-aversa-pozzuoli', 'salerno-vietri-avellino'):
+        elif k in ('6-caserta-aversa', '8-salerno-vietri-avellino'):
             pass  # ordine geografico già dato da pick()
         else:
             z['venues'] = sorted(z['venues'], key=lambda v: (v['zs'], v['name'].lower()))
-        print(k, build(z, f'/home/claude/mappa/z12/{k}.html'), [v['name'] for v in z['venues']])
+        print(k, build(z, f'/home/claude/mappa/z9/{k}.html'), [v['name'] for v in z['venues']])
