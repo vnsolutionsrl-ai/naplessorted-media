@@ -252,7 +252,7 @@ Z['aversa'] = dict(name='Aversa, Giugliano<br><i>e Frattamaggiore</i>', short='A
                    venues=[V_('Macas', 'macas_aversa', 'Aversa'), V_('Accordi Sound Experience', 'accordi_sound_experience', 'Giugliano'),
                            V_('Makerè', 'makereloungebar', 'Giugliano'), V_('Terrazza Sentimento', 'terrazzasentimento.aversa', 'Aversa'),
                            V_('Bonsai Cocktail Bar', 'bonsai.cocktailbar', 'Aversa'), V_('Parentesi Concept Bar', 'parentesiconceptbar', 'Frattamaggiore'),
-                           V_('Principi', 'principi_aversa', 'Aversa'), V_('Diplomatico Wine Bar', 'diplomaticowinebar', 'Frattamaggiore'),
+                           V_('Principi', 'principi_aversa', 'Aversa'), V_('Diplomatico Wine Bar', 'diplomaticowinebar', 'Frattamaggiore', (V + '08-aversa_diplomaticowinebar.jpg', '50% 45%')),
                            V_('Il Mantice', 'il_mantice', 'Frattamaggiore'), V_('Oro Nero', 'oroneroaversa', 'Aversa'),
                            V_('LUX Lounge Bar', 'luxloungebar.aversa', 'Aversa', (V + '08-aversa_luxloungebar.aversa.jpg', '50% 48%'))])
 Z['nola'] = dict(name='Nola<br><i>e dintorni</i>', short='Nola e dintorni', sub='Il Nolano brinda forte',

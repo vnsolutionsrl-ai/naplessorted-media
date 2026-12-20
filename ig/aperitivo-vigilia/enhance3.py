@@ -38,6 +38,8 @@ for p in glob.glob(SRC+'*.jpg'):
         img=cv2.warpAffine(img,M,(w,h),flags=cv2.INTER_CUBIC,borderMode=cv2.BORDER_REFLECT)[int(h*0.40):,:]
     if f=='05-pozzuoli_spinoffpozzuoli.jpg':
         img=img[:1235,:1120]  # toglie la scritta in basso
+    if f=='08-aversa_diplomaticowinebar.jpg':
+        img=img[:,:950]  # toglie la colonna sfocata a destra
     if f=='06-nola_donguido.jpg':
         h,w=img.shape[:2]; W,H=1080,1000
         sh=int(h*W/w); bg=cv2.resize(img,(W,sh))[sh//2-H//2:sh//2+H//2]
