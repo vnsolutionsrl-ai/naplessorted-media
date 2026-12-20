@@ -40,6 +40,10 @@ for p in glob.glob(SRC+'*.jpg'):
         img=img[:1235,:1120]  # toglie la scritta in basso
     if f=='08-aversa_diplomaticowinebar.jpg':
         img=img[:,:950]  # toglie la colonna sfocata a destra
+    if f=='05-salerno_drinkopiteco_.jpg':
+        img=img[:700,:]; W,H=1080,1000
+        bg=(cv2.GaussianBlur(cv2.resize(img,(W,H)),(0,0),30)*0.5).astype(np.uint8)
+        y=(H-700)//2; bg[y:y+700]=cv2.resize(img,(W,700)); img=bg
     if f=='06-nola_donguido.jpg':
         h,w=img.shape[:2]; W,H=1080,1000
         sh=int(h*W/w); bg=cv2.resize(img,(W,sh))[sh//2-H//2:sh//2+H//2]

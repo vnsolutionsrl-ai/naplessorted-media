@@ -67,7 +67,7 @@ carosello,zona,tag,foto,note
 4,Salerno,@barcercopiteco,no,
 4,Salerno,@soulsalerno,no,
 4,Salerno,@bocconcisalerno,no,
-4,Salerno,@drinkopiteco_,no,
+4,Salerno,@drinkopiteco_,si,foto inviata
 4,Cava de' Tirreni e Vietri,@barabocchio,no,
 4,Cava de' Tirreni e Vietri,@invinoveritascava_,no,
 4,Cava de' Tirreni e Vietri,@morhum,no,
@@ -108,7 +108,7 @@ carosello,zona,tag,foto,note
 6,Nola e dintorni,@mabiro_pomigliano,no,
 6,Nola e dintorni,@bclubnola,no,
 6,Nola e dintorni,@yuriexperience,si,FOTO
-6,Nola e dintorni,@kadaveofficial,si,"FOTO dal loro profilo Instagram; DM non ancora inviato"
+6,Nola e dintorni,@kadaveofficial,si,FOTO dal loro profilo Instagram; DM non ancora inviato
 6,Avellino,@bros.avellino,no,
 6,Avellino,@casa.yummi,no,
 6,Avellino,@ilconteelabaronessa,no,
@@ -119,22 +119,22 @@ carosello,zona,tag,foto,note
 6,Avellino,@garofalowine,no,
 6,Avellino,@nolureloungebar,no,
 6,Avellino,@dwineavellino,no,
-nuovo,"Caserta",@labollacaserta,attesa,"DM 19/12 (Buongiorno)"
-nuovo,"Caserta",@frankbar.caserta,si,"DM 19/12 (Buongiorno) - foto inviata"
-nuovo,"Aversa",@luxloungebar.aversa,si,"DM 19/12 (Buongiorno) - foto inviata"
-nuovo,"Aversa",@radici_aversa,attesa,"DM 19/12"
-nuovo,"Salerno",@laltrolatosalerno,attesa,"DM 19/12"
-nuovo,"Salerno",@suscettibilesa,si,"DM 19/12 - foto inviata"
-nuovo,"Cava de' Tirreni",@gran_blues_cafe,attesa,"DM 19/12 - evento Vigilia aperitivo mare e terra dalle 11"
-nuovo,"Cava de' Tirreni",@mademoisellecharlottebistrot,attesa,"DM 19/12"
-nuovo,"Cava de' Tirreni",@ithaybistrot,attesa,"DM 19/12"
-nuovo,"Sorrento",@drymartinisorrento,attesa,"DM 19/12"
-nuovo,"Sorrento",@vistaskybarsorrento,attesa,"DM 19/12"
-nuovo,"Sorrento",@cafelatinosorrento,attesa,"DM 19/12"
-nuovo,"Sorrento",@mihoskybarsorrento,attesa,"DM 19/12"
-nuovo,"Sorrento",@bardelcarminesorrento,attesa,"DM 19/12"
-nuovo,"Sorrento",@bollicine_wine_bar,attesa,"DM 19/12"
-nuovo,"Pompei",@c_pompei_,attesa,"DM 19/12"
-nuovo,"Pompei",@giuliaswinerestaurant,attesa,"DM 19/12"
-nuovo,"Pompei",@spaziosofi,attesa,"DM 19/12"
-nuovo,"Castellammare di Stabia",@caravella_cafe_spirits,attesa,"DM 19/12"
+nuovo,Caserta,@labollacaserta,attesa,DM 19/12 (Buongiorno)
+nuovo,Caserta,@frankbar.caserta,si,DM 19/12 (Buongiorno) - foto inviata
+nuovo,Aversa,@luxloungebar.aversa,si,DM 19/12 (Buongiorno) - foto inviata
+nuovo,Aversa,@radici_aversa,attesa,DM 19/12
+nuovo,Salerno,@laltrolatosalerno,attesa,DM 19/12
+nuovo,Salerno,@suscettibilesa,si,DM 19/12 - foto inviata
+nuovo,Cava de' Tirreni,@gran_blues_cafe,attesa,DM 19/12 - evento Vigilia aperitivo mare e terra dalle 11
+nuovo,Cava de' Tirreni,@mademoisellecharlottebistrot,attesa,DM 19/12
+nuovo,Cava de' Tirreni,@ithaybistrot,attesa,DM 19/12
+nuovo,Sorrento,@drymartinisorrento,attesa,DM 19/12
+nuovo,Sorrento,@vistaskybarsorrento,attesa,DM 19/12
+nuovo,Sorrento,@cafelatinosorrento,attesa,DM 19/12
+nuovo,Sorrento,@mihoskybarsorrento,attesa,DM 19/12
+nuovo,Sorrento,@bardelcarminesorrento,attesa,DM 19/12
+nuovo,Sorrento,@bollicine_wine_bar,attesa,DM 19/12
+nuovo,Pompei,@c_pompei_,attesa,DM 19/12
+nuovo,Pompei,@giuliaswinerestaurant,attesa,DM 19/12
+nuovo,Pompei,@spaziosofi,attesa,DM 19/12
+nuovo,Castellammare di Stabia,@caravella_cafe_spirits,attesa,DM 19/12

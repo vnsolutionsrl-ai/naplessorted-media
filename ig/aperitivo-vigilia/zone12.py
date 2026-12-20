@@ -230,7 +230,7 @@ Z['salerno'] = dict(name='Salerno', short='Salerno', sub='La porta della Costier
                             V_('Mondo Aperitivi', 'mondo_aperitivi'), V_('Bar Isoletta', 'isolettabarsalerno'),
                             V_('Passo Duomo', 'passoduomosalerno'), V_('Utopia Hostaria 0.65', 'utopia_0.65'),
                             V_('Bar Cercopiteco', 'barcercopiteco'), V_('Soul Cocktail Bar', 'soulsalerno'),
-                            V_('Bocconcì', 'bocconcisalerno'), V_('Drinko Piteco', 'drinkopiteco_'),
+                            V_('Bocconcì', 'bocconcisalerno'), V_('Drinko Piteco', 'drinkopiteco_', 'Salerno', (V + '05-salerno_drinkopiteco_.jpg', '50% 50%')),
                             V_('Suscettibile', 'suscettibilesa', 'Salerno', (V + '05-salerno_suscettibilesa.jpg', '62% 50%'))])
 Z['cava'] = dict(name='Cava de’ Tirreni<br><i>e Vietri</i>', short='Cava de’ Tirreni e Vietri', sub='Dai portici al mare', fs=104,
                  bg=P + 'big_1647167444783-8026946a7de1.jpg', bgpos='50% 50%', q='Cava o Vietri: dove brindi il&nbsp;24?',
