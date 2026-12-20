@@ -103,7 +103,7 @@ background:url("{P}vesuvio.jpg") 50% 62%/auto 118% no-repeat;filter:saturate(1.0
 <div class="rub">DOVE I LOCALS SBOCCIANO LA VIGILIA</div>
 <div class="pol"><div class="im"></div><div class="cap">Cin cin!</div></div>
 {tape(800, 404, 150, 3)}
-<div class="tit" style="top:860px"><h1>La Vigilia,<br><i>dove te la fai?</i></h1><p>I nostri consigli per arrivare al cenone molto felice</p></div>
+<div class="tit" style="top:860px"><h1>La Vigilia,<br><i>dove te la fai?</i></h1><p>I nostri consigli per arrivare al cenone già carichi</p></div>
 {tiles}
 </section>{S2}</body></html>'''
 open('/home/claude/mappa/cover2_it_8.html', 'w').write(html)
