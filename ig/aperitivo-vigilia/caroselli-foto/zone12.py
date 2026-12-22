@@ -184,9 +184,9 @@ Z['chiaia'] = dict(name='Chiaia<br><i>e Posillipo</i>', short='Chiaia e Posillip
                            V_('Mosto', 'mostobirrerie'), V_('Mirà', 'miranapoli1958'),
                            V_('GrandTour Cocktail Boutique', 'grandtour.cocktail_boutique', 'Santa Lucia'),
                            V_('Grand Hotel Vesuvio', 'grandhotelvesuvio', 'Lungomare'),
-                           V_('Flanagan’s', 'flanagans_napoli', '', (V + '01-chiaia_flanagans_napoli.jpg', '50% 50%')),
+                           V_('Flanagan’s', 'flanagans_napoli', 'Chiaia', (V + '01-chiaia_flanagans_napoli.jpg', '50% 50%')),
                            V_('Puteca Vineria Naturale', 'puteca_winebar'),
-                           V_('Barril', 'barrilnapoli', '', (V + '01-chiaia_barrilnapoli.jpg', '50% 50%'))])
+                           V_('Barril', 'barrilnapoli', 'Chiaia', (V + '01-chiaia_barrilnapoli.jpg', '50% 50%'))])
 Z['vomero'] = dict(name='Vomero', short='Vomero', sub='Un brindisi di qualità', fs=130,
                    bg=P + 'big_1777403810593-7063e60f5618.jpg', bgpos='50% 50%', q='Vomero: dove brindi il&nbsp;24?',
                    venues=[V_('Archivio Storico', 'archivio_storico_napoli'), V_('Riot Concept Store', 'riotconceptstore'),
@@ -218,7 +218,7 @@ Z['pozzuoli'] = dict(name='Pozzuoli<br><i>e Campi Flegrei</i>', short='Pozzuoli 
                      venues=[V_('Maison Toledo', 'maisontoledopozzuoli', 'Pozzuoli'), V_('Cantieri Flegrei', 'cantieriflegreipozzuoli', 'Pozzuoli'),
                              V_('La Barreria', 'labarreriabar', 'Pozzuoli'), V_('Vagalume', 'vagalumenapoli'),
                              V_('Cycas', 'cycascafe', 'Bacoli'), V_('Mar Limone', 'mar_limone'), V_('Terrazza Ventidue', 'terrazzaventidue'),
-                             V_('The Sign', 'thesign_pozzuoli', 'Pozzuoli'), V_('Spinoff', 'spinoffpozzuoli', 'Lucrino', (V + '05-pozzuoli_spinoffpozzuoli.jpg', '50% 55%')),
+                             V_('The Sign', 'thesign_pozzuoli', 'Pozzuoli'), V_('Spinoff', 'spinoffpozzuoli', 'Pozzuoli', (V + '05-pozzuoli_spinoffpozzuoli.jpg', '50% 55%')),
                              V_('UMD', 'umd.bar', 'Pozzuoli', (V + '05-pozzuoli_umd.bar.jpg', '50% 35%'))])
 Z['sorrento'] = dict(name='Sorrento', short='Sorrento', sub='Una chicca per festeggiare', fs=130,
                      bg=P + 'big_1601385640761-f4977dee62f0.jpg', bgpos='30% 60%', q='Sorrento: dove brindi il&nbsp;24?',
