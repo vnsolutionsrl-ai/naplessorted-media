@@ -58,7 +58,8 @@ def build(z, out):
 if __name__ == '__main__':
     for k, z in C.items():
         if k == '5-nola':
-            z['venues'] = sorted(z['venues'], key=lambda v: (0 if v.get('town', '').startswith('Nola') else 1, v['name'].lower()))
+            ordine = ['donguidoristorante', 'yuriexperience', 'kadaveofficial', 'labotterianola', 'otoro_ishi_nola']
+            z['venues'] = sorted(z['venues'], key=lambda v: ordine.index(v['h']) if v['h'] in ordine else 99)
         elif k in ('1-chiaia-posillipo-pozzuoli', '6-caserta-aversa', '7-salerno-vietri-avellino'):
             pass  # ordine geografico già dato da pick()
         else:
