@@ -36,7 +36,7 @@ C = {
     '4-quartieri-spagnoli': dict(name='Quartieri Spagnoli<br><i>e Toledo</i>', fs=96, short='Quartieri Spagnoli e Toledo', sub='Si brinda nel cuore di Napoli',
                                  bg=E + 'big_1652731527727-482230226cb3.jpg', bgpos='50% 60%', q=Q, venues=pick('qs', 'Quartieri Spagnoli e Toledo')),
     '5-nola': dict(name='Nola<br><i>e dintorni</i>', fs=130, short='Nola e dintorni', sub='Il Nolano brinda forte',
-                   bg=E + 'big_1762883469122-c15463bbce28.jpg', bgpos='50% 40%', q=Q, venues=pick('nola')),
+                   bg='file:///home/claude/foto/big_nola_duomo.jpg', bgpos='50% 30%', credit='Foto: Giuseppe Guida, CC BY-SA 4.0', q=Q, venues=pick('nola')),
     '6-caserta-aversa': dict(name='Caserta<br><i>e Aversa</i>', fs=130, short='Caserta e Aversa', sub='Dalla Reggia alla terra della mozzarella',
                              bg=E + 'big_1767460775240-59eeeaaaf56e.jpg', bgpos='50% 40%', q=Q, venues=pick('caserta', 'Caserta') + pick('aversa', 'Aversa')),
     '7-salerno-vietri-avellino': dict(name='Castellammare, Salerno,<br><i>Vietri e Avellino</i>', fs=84, short='Castellammare, Salerno, Vietri e Avellino', sub='Dalla Costiera all’Irpinia',
